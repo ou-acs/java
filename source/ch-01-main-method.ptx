@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<chapter xml:id="ch-01-main-method" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>The main method</title>
+
+  <introduction>
+    <p> Learn about the inner workings of the main method. </p>
+  </introduction>
+
+  <!-- include sections -->
+  <xi:include href="sec-01-01-main-method.ptx" />
+  
+
+</chapter>

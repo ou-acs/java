@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-02-01-primitives" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Primitive Data Types</title>
+
+  <p> Video: Primitive Data Types </p>
+
+  <video youtube="ft_Wxw6thv4"/> 
+
+  <exercise label="matching-datatype-1">
+  <statement>
+    <p>Match the data type with its correct category. Integral here means whole numbers whereas Floating means numbers with fractions.</p>
+  </statement>
+  <matches>
+    <match>
+      <premise>int</premise>
+      <premise>byte</premise>
+      <premise>short</premise>
+      <premise>long</premise>
+      <response>Integral</response>
+    </match>
+    <match>
+      <premise>float</premise>
+      <premise>double</premise>
+      <response>Floating</response>
+    </match>
+    <match>
+      <response>Text</response>
+    </match>
+    <match>
+      <response>Reference</response>
+    </match>
+  </matches>
+</exercise>
+
+<exercise label="mcq-platform">
+  <statement>
+    <p>When porting a Java program from one platform (say Windows) to another (say Unix), what needs to be done about data types?</p>
+  </statement>
+  <choices>
+    <choice correct="no">
+      <statement><p>If data type sizes are different for the new platform, then the program may need some modifications.</p></statement>
+      <feedback><p>Incorrect! Remember, Java is 'write once, run anywhere' because JVM takes care of data-type related issues.</p></feedback>
+    </choice>
+    <choice correct="yes">
+      <statement><p> Nothing needs to be done as JVM will take care of data-type differences. </p></statement>
+      <feedback><p>Correct! JVM takes care of converting to the underlying operating system's data types.</p></feedback>
+    </choice>
+     <choice correct="no">
+      <statement><p> Java written for one platform cannot be run on any other platform.</p></statement>
+      <feedback><p>Incorrect! Remember, Java is 'write once, run anywhere' because JVM takes care of data-type related issues.</p></feedback>
+    </choice>
+     <choice correct="no">
+      <statement><p>None of the above.</p></statement>
+      <feedback><p>Incorrect! Remember, Java is 'write once, run anywhere' because JVM takes care of data-type related issues.</p></feedback>
+    </choice>
+  </choices>
+</exercise>
+ 
+ <listing xml:id="java-demo-1">
+  <title>Interactive Java Example</title>
+  <program xml:id="java-hello-1" interactive="activecode" language="java">
+    <code>
+      public class HelloWorld {
+          public static void main(String[] args) {
+              System.out.println("Hello, Java!");
+          }
+      }
+    </code>
+  </program>
+</listing>
+
+</section>
