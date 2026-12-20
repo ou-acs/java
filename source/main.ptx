@@ -14,6 +14,7 @@
     <!-- Include chapters -->
     <xi:include href="./ch-01-main-method.ptx" />
     <xi:include href="./ch-02-datatypes.ptx" />
+    <xi:include href="./ch-03-lab-01.ptx" />
 
 
 

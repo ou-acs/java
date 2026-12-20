@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-03-01-lab-01" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Lab-01</title>
+
+    <p>    In this lab, you will learn to </p>
+    <p><ol>
+        <li>use float and int as primitive data types</li>
+        <li>use conditional statements</li>
+    </ol></p>
+
+<paragraphs>
+<title>Problem statement</title>
+<p> Write a program that takes two inputs from the user – weight in pounds and height in inches – and calculates BMI (Body Mass Index) using the formula:</p>
+    <p><m> BMI = \frac{Weight}{Height^2} \times 703 
+        
+    </m></p>
+
+
+<p><url href= "https://en.wikipedia.org/wiki/Body_mass_index">reference: https://en.wikipedia.org/wiki/Body_mass_index</url></p>
+</paragraphs>
+
+<p>Based on this calculated BMI, the program should also print the category to which the person belongs as per the following table:
+    
+</p>
+
+<table>
+  <title>BMI categories</title>
+  <tabular halign="center">
+    <row header="yes" bottom="minor" >
+      <cell>BMI </cell>
+      <cell>Category </cell>
+    </row>
+    <row>
+      <cell>&lt; 18.5</cell>
+      <cell>Underweight</cell>
+    </row>
+    <row>
+      <cell>&lt; 25</cell>
+      <cell>Normal</cell>
+    </row>
+    <row>
+      <cell>&lt; 30</cell>
+      <cell>Overweight</cell>
+    </row>
+    <row>
+      <cell>&gt;= 30</cell>
+      <cell>Obese</cell>
+    </row>
+    </tabular>
+</table>
+
+<p> The console I/O for all these four scenarios are shown below. </p>
+
+<paragraphs>
+    <title>Scenario 1</title>
+<pre>
+    Welcome to BMI Calculator!
+    Please enter your weight in pounds
+    125
+    Please enter your height in inches
+    70
+    Your BMI is: 17.933674
+    Your rounded BMI is: 18
+    Your weight status is: Underweight
+</pre>
+</paragraphs>
+
+
+<paragraphs>
+    <title>Scenario 2</title>
+    <pre>
+            
+        Welcome to BMI Calculator!
+        Please enter your weight in pounds
+        150
+        Please enter your height in inches
+        68
+        Your BMI is: 22.804932
+        Your rounded BMI is: 23
+        Your weight status is: Normal      
+    </pre>
+</paragraphs>
+
+<paragraphs>
+    <title>Scenario 3</title>
+    <pre>            
+        Welcome to BMI Calculator!
+        Please enter your weight in pounds
+        170
+        Please enter your height in inches
+        65
+        Your BMI is: 28.28639
+        Your rounded BMI is: 28
+        Your weight status is: Overweight      
+    </pre>
+</paragraphs>
+
+<paragraphs>
+    <title>Scenario 4</title>
+    <pre>            
+        Welcome to BMI Calculator!
+        Please enter your weight in pounds
+        170
+        Please enter your height in inches
+        60
+        Your BMI is: 33.197224
+        Your rounded BMI is: 33
+        Your weight status is: Obese    
+    </pre>
+</paragraphs>
+
+<paragraphs>
+    <title>Solution Design</title>
+
+    <image source="images/BMICalculator.png" width="60%">
+        <shortdescription>BMI Calculator class diagram</shortdescription>
+        
+    </image>
+
+    <p>
+        The program will have one class called BMICalculator that has four methods as shown in the class diagram. Refer to the comments given in BMICalculator.java listing provided below to know more about these methods.
+    </p>
+
+
+    
+</paragraphs>
+
+<p>Here is the code file with some starter code to help you get started. Fill in the code where it says <em>//write your code here</em>.</p>
+<p><alert>Note that the package name is lab0b</alert>.</p>
+
+<listing xml:id="lab-0b">
+    <title>BMI Calculator</title>
+    <program xml:id="BMICalculator" interactive="activecode" language="java">
+    <code>
+package lab0b;
+
+import java.util.Scanner;
+
+/**BMICalculator takes two inputs - weight in pounds and height in inches - from the user
+ * and calculates BMI according to the formula: BMI = (weight / (height * height)) * 703.
+ * It gives output in two forms: float and integer. 
+ * It also tells the category to which the BMI belongs: underweight, normal, overweight, or obese
+ * @author ndwivedi
+ */
+
+public class BMICalculator {
+
+	/**calculateBMI() returns calculated BMI as a float as per the formula given above */
+	//DO NOT CHANGE THE METHOD SIGNATURE
+	float calculateBMI(float weight, float height) {
+		//write your code here
+		return 0;
+	}
+
+	/**calculateRoundedBMI() returns the rounded value of BMI as an int. 
+	 * It is calculated as per the formula given above. */
+	//DO NOT CHANGE THE METHOD SIGNATURE
+	int calculateRoundedBMI(float weight, float height) {
+		//write your code here
+		return 0;
+	}
+
+	/**findBMIStatus() takes bmi value as a parameter and returns a String value that can be
+	 * Underweight, Normal, Overweight, or Obese. 
+	 * Note that Java's string comparison is case-sensitive by default, unless otherwise specified. 
+	 * The test-case for this method also compares the output in a case-sensitive manner. */
+	//DO NOT CHANGE THE METHOD SIGNATURE
+	String findBMIStatus(float bmi) {
+		//write your code here
+		return null;
+
+	}
+
+	//DO NOT CHANGE THIS METHOD
+	public static void main(String[] args) {
+		BMICalculator bmiCalc = new BMICalculator();
+		Scanner input = new Scanner(System.in);
+		System.out.println("Welcome to BMI Calculator!");
+		System.out.println("Please enter your weight in pounds");
+		float weight = input.nextFloat();
+		System.out.println("Please enter your height in inches");
+		float height = input.nextFloat();
+		float bmi = bmiCalc.calculateBMI(weight, height);
+		System.out.println("Your BMI is: " + bmi );
+		System.out.println("Your rounded BMI is: " + bmiCalc.calculateRoundedBMI(weight, height));
+		System.out.println("Your weight status is: " + bmiCalc.findBMIStatus(bmi));
+		input.close();
+	}
+}
+
+    </code>
+  </program>
+</listing>
+
+
+<p>Test your program with the following JUnit test cases. </p>
+
+<listing xml:id="lab0b-test">
+    <title>BMI Calculator Test Cases</title>
+    <program xml:id="BMICalculator-test" interactive="activecode" language="java">
+    <code>
+    package lab0b;
+
+    import static org.junit.Assert.*;
+    import org.junit.Test;
+    public class TestBMICalculator {
+	
+	BMICalculator bmiCalc = new BMICalculator();
+
+	@Test
+	public void test1_CalculateBMI() {
+		assertEquals("Test calc BMI", 25.845589, bmiCalc.calculateBMI(170, 68), 0.000001);
+	}
+	
+	@Test
+	public void test2_CalculateRoundedBMI() {
+		assertEquals("Test rounded BMI", 26, bmiCalc.calculateRoundedBMI(170, 68));
+	}
+
+	@Test
+	public void test3_FindBMIStatus_Underweight() {
+		assertEquals("Test BMI status", "Underweight", bmiCalc.findBMIStatus(18));
+	}
+	
+	@Test
+	public void test4_FindBMIStatus_Normal() {
+		assertEquals("Test BMI status", "Normal", bmiCalc.findBMIStatus(20));
+	}
+	
+	@Test
+	public void test5_FindBMIStatus_Overweight() {
+		assertEquals("Test BMI status", "Overweight", bmiCalc.findBMIStatus(25));
+	}
+	
+	@Test
+	public void test6_FindBMIStatus_Obese() {
+		assertEquals("Test BMI status", "Obese", bmiCalc.findBMIStatus(30));
+	}
+}
+</code>
+</program>
+</listing>
+
+
+
+</section>

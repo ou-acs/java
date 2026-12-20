@@ -107,7 +107,6 @@
               private-solutions="private-solutions.xml">
     -->
   </source>
-
   <numbering>
     <!-- The divisions element describes the numbering of divisions.   -->
     <!-- @level is the deepest division that gets a number, 0 through  -->
