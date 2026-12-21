@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<chapter xml:id="ch-04-lab-0b" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Labs</title>
+
+
+
+  <!-- include sections -->
+  <xi:include href="sec-04-01-lab-0b.ptx" />
+  
+
+</chapter>

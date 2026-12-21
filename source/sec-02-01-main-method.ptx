@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-02-01-main-method" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>The main method</title>
+
+  <p> Video: The main method </p>
+
+  <video youtube="mF5_ZlE0q34"/> 
+
+  <listing xml:id="java-demo-1">
+  <title>Interactive Java Example</title>
+  <program xml:id="java-hello-1" interactive="activecode" language="java">
+    <code>
+      public class HelloWorld {
+          public static void main(String[] args) {
+              System.out.println("Hello, Java!");
+          }
+      }
+    </code>
+  </program>
+  </listing>
+
+</section>

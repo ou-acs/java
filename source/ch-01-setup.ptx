@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<chapter xml:id="ch-01-setup" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Setup</title>
+
+  <introduction>
+    <p> Setup the environment to work on the labs. </p>
+  </introduction>
+
+  <!-- include sections -->
+  <xi:include href="sec-01-01-setup.ptx" />
+  
+
+</chapter>

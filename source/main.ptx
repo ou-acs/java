@@ -6,15 +6,16 @@
 
   <book xml:id="my-java-book">
     <title>Learning Java</title>
-    <subtitle>From data types to multithreading</subtitle>
+    
 
     <!-- Include frontmatter -->
     <xi:include href="./frontmatter.ptx" />
 
     <!-- Include chapters -->
-    <xi:include href="./ch-01-main-method.ptx" />
-    <xi:include href="./ch-02-datatypes.ptx" />
-    <xi:include href="./ch-03-lab-01.ptx" />
+    <xi:include href="./ch-01-setup.ptx" />
+    <xi:include href="./ch-02-main-method.ptx" />
+    <xi:include href="./ch-03-datatypes.ptx" />
+    <xi:include href="./ch-04-lab-0b.ptx" />
 
 
 

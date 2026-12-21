@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<section xml:id="sec-02-01-primitives" xmlns:xi="http://www.w3.org/2001/XInclude">
+<section xml:id="sec-03-01-primitives" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Primitive Data Types</title>
 
   <p> Video: Primitive Data Types </p>
@@ -57,17 +57,6 @@
   </choices>
 </exercise>
  
- <listing xml:id="java-demo-1">
-  <title>Interactive Java Example</title>
-  <program xml:id="java-hello-1" interactive="activecode" language="java">
-    <code>
-      public class HelloWorld {
-          public static void main(String[] args) {
-              System.out.println("Hello, Java!");
-          }
-      }
-    </code>
-  </program>
-</listing>
+
 
 </section>

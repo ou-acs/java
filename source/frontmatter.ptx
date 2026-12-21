@@ -15,6 +15,9 @@
       <today />
     </date>
 
+    
+
+
     <website>
       <url href="https://pretextbook.org">My Website</url>
     </website>
@@ -31,6 +34,16 @@
   <titlepage>
     <titlepage-items/>
   </titlepage>
+
+<preface>
+<p>
+  This book is a collection of learning materials that I used for over 10 years when I taught Java to grad students at Heinz College, CMU. Heinz has moved on to Python, so now I can share this with anyone who wishes to learn or revisit Java. 
+</p>
+<p>
+  The courses I taught comprised much more than what is available in this book, such as videos from LinkedIn Learning or other reading materials that are copyrighted and cannot be included here. So the book is not comprehensive and has many gaps between one lesson to the next. I will continue to plug those gaps whenever I can.  
+</p>
+
+</preface>
 
   <colophon xml:id="front-colophon">
     <colophon-items/>

@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-01-01-setup" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Lab setup</title>
+
+
+  <paragraphs>
+  
+        In this lab, you will get your computer ready and tested for future labs in this course by getting your Java and Eclipse installed and running, familiarizing yourself with Eclipse IDE, project, and packages, and understanding how to perform test-driven development using Junit library.
+  
+        Here are the steps:
+        <ol>
+            <li> Install Java JDK: <url href = "https://www.oracle.com/java/technologies/downloads/"> https://www.oracle.com/java/technologies/downloads/</url> </li>
+            <li> Install Eclipse: <url href="https://eclipseide.org/">https://eclipseide.org/</url> </li>
+            <li> Create Workspace: Open Eclipse. It will ask you to create a Workspace. Enter a name for the folder where you want to store your java files.
+
+        <image source="images/Lab0A-Fig1.png" width="60%">
+            <shortdescription>Eclipse workspace creation</shortdescription>
+            
+        </image>
+        </li>
+
+        <li>
+            <p>Create Project: Create a project called <q>Labs</q> in Eclipse (File -> New -> Java Project). You will use this for rest of the course. If you are using Java version 9 or higher, Eclipse will ask you if you want to create a Module or module-info file. Make sure you choose <alert>NOT</alert> to create a module or module-info file.</p>
+            <image source="images/Lab0A-Fig2.png" width="80%">
+            <shortdescription>Eclipse workspace creation</shortdescription>
+            </image>
+        </li>
+
+
+</ol>
+        
+  </paragraphs>
+
+
+  <p> Now watch the following video to learn more about the lab setup and test-driven development approach used in this course.</p>
+
+  <video youtube="cpRNBtrLnWE"/> 
+
+
+
+<p>Here is the code file with some starter code to help you get started. Fill in the code where it says <em>//write your code here</em>.</p>
+<p><alert>Note that the package name is lab0a</alert>.</p>
+
+<listing xml:id="lab-0a">
+    <title>Calculator</title>
+    <program xml:id="Calculator" interactive="activecode" language="java">
+    <code>
+        package lab0a;
+        import java.util.Scanner;
+        public class Calculator {
+            int add(int x, int y) {
+                //write your code here
+                return 0;
+            }
+            int subtract(int x, int y) {
+                //write your code here
+                return 0;
+            }
+            int multiply (int x, int y) {
+                //write your code here
+                return 0;
+            }
+            int divide(int x, int y) {
+                //write your code here
+                return 0;
+            }
+            /**DO NOT CHANGE THIS METHOD **/
+            public static void main(String[] args) {
+                Calculator calc = new Calculator();
+                Scanner input = new Scanner(System.in);
+                System.out.println("Enter x");
+                int x = input.nextInt();
+                System.out.println("Enter y");
+                int y = input.nextInt();
+                System.out.printf("x + y = %d%n", calc.add(x, y));
+                System.out.printf("x - y = %d%n", calc.subtract(x, y));
+                System.out.printf("x * y = %d%n", calc.multiply(x, y));
+                System.out.printf("x / y = %d%n", calc.divide(x, y));
+                input.close();
+            }
+        }
+    </code>
+</program>
+</listing>
+
+
+<p>Test your program with the following JUnit test cases. </p>
+
+<listing xml:id="lab0a-test">
+    <title>Calculator Test Cases</title>
+    <program xml:id="Calculator-test" interactive="activecode" language="java">
+    <code>
+    package lab0a;
+    import static org.junit.Assert.*;
+    import org.junit.Before;
+    import org.junit.Test;
+    public class TestCalculator {
+        Calculator calc = new Calculator();
+
+        @Test
+        public void test1_testAdd() {
+            assertEquals("Test add", 4, calc.add(2, 2));
+        }
+        @Test
+        public void test2_testSubtract() {
+            assertEquals("Test subtract", 0, calc.subtract(2, 2));
+        }
+        @Test
+        public void test3_testMultiply() {
+            assertEquals("Test multiply", 4, calc.multiply(2, 2));
+        }
+        @Test
+        public void test4_testDivide() {
+            assertEquals("Test divide", 1, calc.divide(2, 2));
+        }
+        @Test
+        public void test4_testDivideByZero() {
+            assertEquals("Test divide by zero", 0, calc.divide(2, 0));
+        }
+    }
+    </code>
+    </program>
+</listing>
+
+</section>
