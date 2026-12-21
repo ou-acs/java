@@ -3,7 +3,9 @@
 <pretext xml:lang="en-US" xmlns:xi="http://www.w3.org/2001/XInclude">
   <!-- we first include a file which contains the docinfo element: -->
   <xi:include href="./docinfo.ptx" />
-
+  <docinfo>
+    <rename element="colophon">Copyright </rename>
+  </docinfo>
   <book xml:id="my-java-book">
     <title>Learning Java</title>
     
