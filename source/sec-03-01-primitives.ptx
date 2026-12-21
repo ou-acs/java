@@ -9,7 +9,7 @@
 
   <exercise label="matching-datatype-1">
   <statement>
-    <p>Match the data type with its correct category. Integral here means whole numbers whereas Floating means numbers with fractions.</p>
+    <p>Match the data type with its correct category. Integral here means whole numbers whereas Floating means numbers with fractions. Drag the data type on the left to the correct box on the right.</p>
   </statement>
   <matches>
     <match>

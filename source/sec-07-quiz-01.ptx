@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-07-quiz-01" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Quiz 1</title>
+
+  <exercise label="mcq-operator">
+  <statement>
+    <p>What will print after the following piece of code is executed?</p>
+    <listing>
+    <program xml:id="mcq-operator" interactive="activecode" language="java">
+    <code>
+    int a = 3;
+    int b = 5;
+    int c = (a++) + (++b)
+    System.out.println(a +", " + b + ", ", + c);
+    </code>
+    </program>
+    </listing>
+  </statement>
+  <choices>
+    <choice correct="no">
+      <statement><p>3, 5, 8</p></statement>
+      <feedback><p>Incorrect! </p></feedback>
+    </choice>
+    <choice correct="no">
+      <statement><p>4, 6, 10 </p></statement>
+      <feedback><p>Incorrect! </p></feedback>
+    </choice>
+     <choice correct="yes">
+      <statement><p> 4, 6, 9</p></statement>
+      <feedback><p>Correct!</p></feedback>
+    </choice>
+     <choice correct="no">
+      <statement><p>4, 6, 8</p></statement>
+      <feedback><p>Incorrect!</p></feedback>
+    </choice>
+  </choices>
+</exercise>
+
+  <exercise label="mcq-loop1">
+  <statement>
+    <p>Given the following code, when will the while-loop exit?</p>
+    <listing>
+    <program xml:id="mcq-loop1" interactive="activecode" language="java">
+    <code>
+    boolean flag = false;
+    int guess = 0;
+    Scanner input = new Scanner(System.in);
+    while (flag) {
+        System.out.println("Guess a number between 0 an 9");
+        guess = input.nextInt();
+        switch (guess) {
+            case 8: flag = !flag;
+                break;
+            default: continue;
+        }
+    }
+    input.close();
+    </code>
+    </program>
+    </listing>
+  </statement>
+  <choices>
+    <choice correct="yes">
+      <statement><p>When user will input 8. </p></statement>
+      <feedback><p>Correct! </p></feedback>
+    </choice>
+    <choice correct="no">
+      <statement><p>When user will input any number between 0 an 9.</p></statement>
+      <feedback><p>Incorrect! </p></feedback>
+    </choice>
+     <choice correct="no">
+      <statement><p> This loop will never exit.</p></statement>
+      <feedback><p>Incorrect!</p></feedback>
+    </choice>
+     <choice correct="no">
+      <statement><p>It is hard to tell as we do not know what the user will enter.</p></statement>
+      <feedback><p>Incorrect!</p></feedback>
+    </choice>
+  </choices>
+</exercise>
+
+<exercise label="matching-Integer">
+  <statement>
+    <p>We know that int data type in Java can hold 4 bytes. Based on that how many bytes can the following data type hold? Drag the data type on the left to the correct box on the right.</p>
+  </statement>
+  <matches>
+    <match>
+      <premise>Integer</premise>
+      <response>4</response>
+    </match>
+    <match>
+      <premise>BigInteger</premise>
+      <response>As long as any String data</response>
+    </match>
+    <match>
+      <response>8</response>
+    </match>
+    <match>
+      <response>Depends on the operating system</response>
+    </match>
+    <match>
+      <response>Depends on Java version</response>
+    </match>
+</matches>
+</exercise>
+
+ <exercise label="mcq-switch">
+  <statement>
+    <p>Select the statement(s) that will print when following code is executed and user enters 'pm'.</p>
+    <listing>
+    <program xml:id="mcq-switch" interactive="activecode" language="java">
+    <code>
+    Scanner input = new Scanner(System.in);
+    System.out.println("Is it AM or PM"?);
+    switch (input.next()) {
+        case "AM":
+        case "am":
+            System.out.println("Good morning!");
+        case "PM":
+        case "pm":
+            System.out.prinltn("Good evening!");
+        default: System.out.println("Good bye!");
+    }
+    input.close();
+    </code>
+    </program>
+    </listing>
+  </statement>
+  <choices>
+    <choice correct="no">
+      <statement><p>Good morning! </p></statement>
+      <feedback><p>Incorrect! </p></feedback>
+    </choice>
+    <choice correct="yes">
+      <statement><p>Good evening!</p></statement>
+      <feedback><p>Correct! </p></feedback>
+    </choice>
+     <choice correct="yes">
+      <statement><p> Good bye!</p></statement>
+      <feedback><p>Correct!</p></feedback>
+    </choice>
+     <choice correct="no">
+      <statement><p>Nothing will print.</p></statement>
+      <feedback><p>Incorrect!</p></feedback>
+    </choice>
+  </choices>
+</exercise>
+
+  <exercise label="mcq-loop2">
+  <statement>
+    <p>What will print when the following loop is executed?</p>
+    <listing>
+    <program xml:id="mcq-loop2" interactive="activecode" language="java">
+    <code>
+    for (int i = 0; ; i++){
+        System.out.println(i + " ");
+        if (i % 2 == 0) break;
+    }
+    </code>
+    </program>
+    </listing>
+  </statement>
+  <choices>
+    <choice correct="yes">
+      <statement><p>0 </p></statement>
+      <feedback><p>Correct! </p></feedback>
+    </choice>
+    <choice correct="no">
+      <statement><p>0 1</p></statement>
+      <feedback><p>Incorrect! </p></feedback>
+    </choice>
+     <choice correct="no">
+      <statement><p>0 1 2</p></statement>
+      <feedback><p>Incorrect!</p></feedback>
+    </choice>
+     <choice correct="no">
+      <statement><p>This is an infinite loop.</p></statement>
+      <feedback><p>Incorrect!</p></feedback>
+    </choice>
+  </choices>
+</exercise>
+
+<exercise label="mcq-string">
+  <statement>
+    <p>Given the code below, which of the following statements is correct?</p>
+    <listing>
+    <program xml:id="mcq-string" interactive="activecode" language="java">
+    <code>
+    public class StringUser {
+        public static void main(String[] args){
+            String s1 = "Hello ";
+            String s2 = "World";
+            s1 = s1.concat(s2);
+        }
+    }
+    </code>
+    </program>
+    </listing>
+  </statement>
+  <choices>
+    <choice correct="no">
+      <statement><p>The new string "Hello World" will overwrite  old string "Hello" in the memory. </p></statement>
+      <feedback><p>Incorrect! </p></feedback>
+    </choice>
+    <choice correct="no">
+      <statement><p>s1 will point both to the old "Hello" string and "World" string.</p></statement>
+      <feedback><p>Incorrect! </p></feedback>
+    </choice>
+     <choice correct="yes">
+      <statement><p>A new string "Hello World" will be created in memory and s1 will point to this new string.</p></statement>
+      <feedback><p>Correct!</p></feedback>
+    </choice>
+     <choice correct="no">
+      <statement><p>String s2 will be moved next to string s1's location in the memory to make "Hello World".</p></statement>
+      <feedback><p>Incorrect!</p></feedback>
+    </choice>
+  </choices>
+</exercise>
+
+<exercise label="mcq-precision">
+  <statement>
+    <p>Which of the following provides highest precision when dealing with real numbers?</p>
+  </statement>
+  <choices>
+    <choice correct="no">
+      <statement><p>Primitive type float </p></statement>
+      <feedback><p>Incorrect! </p></feedback>
+    </choice>
+    <choice correct="no">
+      <statement><p>Primitive type double</p></statement>
+      <feedback><p>Incorrect! </p></feedback>
+    </choice>
+     <choice correct="no">
+      <statement><p>Wrapper class Double</p></statement>
+      <feedback><p>Incorrect!</p></feedback>
+    </choice>
+     <choice correct="no">
+      <statement><p>Wrapper class Float</p></statement>
+      <feedback><p>Incorrect!</p></feedback>
+    </choice>
+    <choice correct="no">
+      <statement><p>Wrapper class BigInteger</p></statement>
+      <feedback><p>Incorrect!</p></feedback>
+    </choice>
+    <choice correct="yes">
+      <statement><p>Wrapper class BigDecimal</p></statement>
+      <feedback><p>Correct!</p></feedback>
+    </choice>
+  </choices>
+</exercise>
+
+<exercise label="mcq-statically-typed-2">
+  <statement>
+    <p>What does the statement <em>'Java is a statically typed language'</em> mean?</p>
+  </statement>
+  <choices>
+    <choice correct="no">
+      <statement><p>Java has 'static' as one of its data types </p></statement>
+      <feedback><p>Incorrect! </p></feedback>
+    </choice>
+    <choice correct="no">
+      <statement><p>Java requires 'public static void main(String[] args) in all programs</p></statement>
+      <feedback><p>Incorrect! </p></feedback>
+    </choice>
+     <choice correct="yes">
+      <statement><p>Java requires the data-type of variables to be declared before being used</p></statement>
+      <feedback><p>Correct!</p></feedback>
+    </choice>
+     <choice correct="no">
+      <statement><p>Java data types can be changed as long as they are declared static</p></statement>
+      <feedback><p>Incorrect!</p></feedback>
+    </choice>
+
+  </choices>
+</exercise>
+
+
+</section>

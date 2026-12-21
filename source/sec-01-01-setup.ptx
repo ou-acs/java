@@ -5,6 +5,8 @@
 
 
   <paragraphs>
+    <title>Setup the dev environment</title>
+    <p>
   
         In this lab, you will get your computer ready and tested for future labs in this course by getting your Java and Eclipse installed and running, familiarizing yourself with Eclipse IDE, project, and packages, and understanding how to perform test-driven development using Junit library.
   
@@ -17,8 +19,7 @@
         <image source="images/Lab0A-Fig1.png" width="60%">
             <shortdescription>Eclipse workspace creation</shortdescription>
             
-        </image>
-        </li>
+        </image> </li>
 
         <li>
             <p>Create Project: Create a project called <q>Labs</q> in Eclipse (File -> New -> Java Project). You will use this for rest of the course. If you are using Java version 9 or higher, Eclipse will ask you if you want to create a Module or module-info file. Make sure you choose <alert>NOT</alert> to create a module or module-info file.</p>
@@ -28,8 +29,8 @@
         </li>
 
 
-</ol>
-        
+        </ol>
+        </p>
   </paragraphs>
 
 
