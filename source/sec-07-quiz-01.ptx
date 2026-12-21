@@ -6,7 +6,7 @@
   <exercise label="mcq-operator">
   <statement>
     <p>What will print after the following piece of code is executed?</p>
-    <listing>
+    
     <program xml:id="mcq-operator" interactive="activecode" language="java">
     <code>
     int a = 3;
@@ -15,7 +15,7 @@
     System.out.println(a +", " + b + ", ", + c);
     </code>
     </program>
-    </listing>
+    
   </statement>
   <choices>
     <choice correct="no">
@@ -40,7 +40,7 @@
   <exercise label="mcq-loop1">
   <statement>
     <p>Given the following code, when will the while-loop exit?</p>
-    <listing>
+    
     <program xml:id="mcq-loop1" interactive="activecode" language="java">
     <code>
     boolean flag = false;
@@ -58,7 +58,7 @@
     input.close();
     </code>
     </program>
-    </listing>
+    
   </statement>
   <choices>
     <choice correct="yes">
@@ -108,7 +108,7 @@
  <exercise label="mcq-switch">
   <statement>
     <p>Select the statement(s) that will print when following code is executed and user enters 'pm'.</p>
-    <listing>
+    
     <program xml:id="mcq-switch" interactive="activecode" language="java">
     <code>
     Scanner input = new Scanner(System.in);
@@ -125,7 +125,7 @@
     input.close();
     </code>
     </program>
-    </listing>
+    
   </statement>
   <choices>
     <choice correct="no">
@@ -150,7 +150,7 @@
   <exercise label="mcq-loop2">
   <statement>
     <p>What will print when the following loop is executed?</p>
-    <listing>
+    
     <program xml:id="mcq-loop2" interactive="activecode" language="java">
     <code>
     for (int i = 0; ; i++){
@@ -159,7 +159,7 @@
     }
     </code>
     </program>
-    </listing>
+    
   </statement>
   <choices>
     <choice correct="yes">
@@ -184,7 +184,7 @@
 <exercise label="mcq-string">
   <statement>
     <p>Given the code below, which of the following statements is correct?</p>
-    <listing>
+    
     <program xml:id="mcq-string" interactive="activecode" language="java">
     <code>
     public class StringUser {
@@ -196,7 +196,7 @@
     }
     </code>
     </program>
-    </listing>
+    
   </statement>
   <choices>
     <choice correct="no">
