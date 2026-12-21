@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-05-02-more-wrappers" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>More Wrappers</title>
+
+  <p> Video: More Wrappers </p>
+
+  <video youtube="TtxySzF2lAs"/> 
+
+
+
+<exercise label="mcq-parseint">
+  <statement>
+    <p>What will the following code print?</p>
+    <listing>
+    <program xml:id="mcq-parseint" interactive="activecode" language="java">
+    <code>
+    String string = "One , 1";
+    String[] array = string.split(",");
+    int number = Integer.parseInt(array[1]);
+    System.out.println(number);
+    </code>
+    </program>
+    </listing>
+  </statement>
+  <choices>
+    <choice correct="no">
+      <statement><p>One</p></statement>
+      <feedback><p>Incorrect! Note that there are some spaces around comma, and also One is not at index 1.</p></feedback>
+    </choice>
+    <choice correct="no">
+      <statement><p>1 </p></statement>
+      <feedback><p>Incorrect! Note that there are some spaces around comma. </p></feedback>
+    </choice>
+     <choice correct="no">
+      <statement><p> One 1</p></statement>
+      <feedback><p>Incorrect! Note that the 2nd statement is splitting the string, and there are some spaces around comma.</p></feedback>
+    </choice>
+     <choice correct="yes">
+      <statement><p>It will throw an error.</p></statement>
+      <feedback><p>Correct! There are some spaces around comma which need to be trimmed before the number at index 1 can be converted to int.</p></feedback>
+    </choice>
+  </choices>
+</exercise>
+ 
+<exercise label="mcq-trim">
+  <statement>
+    <p>Given the following code, what needs to be done to fix it?</p>
+    <listing>
+      <program xml:id="mcq-trim" interactive="activecode" language="java">
+        <code>
+
+        String string = "One , 1";
+        String[] array = string.split(",");
+        int number = Integer.parseInt(array[1]);
+        System.out.println(number);
+      </code>
+    </program>
+  </listing>
+  </statement>
+  <choices>
+    <choice correct="no">
+      <statement><p> No need to change anything. This code works!</p></statement>
+      <feedback><p>Incorrect! This code will throw a NumberFormatException at run time. Note that there are extra spaces around comma in the string that need to be trimmed.</p></feedback>
+    </choice>
+    <choice correct="no">
+      <statement><p>Change string.split(",") to string.split("\,")  </p></statement>
+      <feedback><p>Incorrect! As was shown in the video, the regex for comma doesn't require a backslash. </p></feedback>
+    </choice>
+     <choice correct="no">
+      <statement><p> Change Integer.parseInt(array[1]) to Integer.parseInt(array[2]).</p></statement>
+      <feedback><p>Incorrect! The array index is correct. It is the spaces around the comma that need to be trimmed.</p></feedback>
+    </choice>
+     <choice correct="yes">
+      <statement><p>Change Integer.parseInt(array[1]) to Integer.parseInt(array[1].trim()) </p></statement>
+      <feedback><p>Correct! Remember to do this every time you read string data and you need to extract numbers out of it. </p></feedback>
+    </choice>
+  </choices>
+</exercise>
+
+
+<exercise label="mcq-big-integer">
+  <statement>
+    <p>In the following code, two variables i and bi are defined. Then i is incremented by the value stored in bi, as shown. Now you need to increment the value stored in bi by i. What would be the correct code statement to do that?</p>
+    <listing>
+      <program xml:id="mcq-big-integer" interactive="activecode" language="java">
+        <code>
+          BigInteger bi = new BigInteger("10");
+          int i = 10;
+
+          i = i + bi.intValue();
+      </code>
+    </program>
+  </listing>
+  </statement>
+  <choices>
+    <choice correct="no">
+      <statement><p> bi = bi + i; </p></statement>
+      <feedback><p>Incorrect! Remember that BigInteger does arithmetic by using its methods, such as add(), and not using operators such as +.</p></feedback>
+    </choice>
+    <choice correct="no">
+      <statement><p> bi = bi.add(i);  </p></statement>
+      <feedback><p>Incorrect! bi.add() method takes BigInteger as a parameter and not an int.</p></feedback>
+    </choice>
+     <choice correct="yes">
+      <statement><p> bi = bi.add(BigInteger.valueOf(i)); </p></statement>
+      <feedback><p>Correct!</p></feedback>
+    </choice>
+     <choice correct="no">
+      <statement><p>bi = bi + new BigInteger(i);  </p></statement>
+      <feedback><p>Incorrect! Remember that BigInteger does arithmetic by using its methods, such as add(), and not using operators such as +. </p></feedback>
+    </choice>
+  </choices>
+</exercise>
+
+</section>

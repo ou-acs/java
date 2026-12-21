@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-05-01-reference-datatype" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Reference Data Types</title>
+
+  <p> Video: Reference Data Types </p>
+
+  <video youtube="od-wpfp3b3w"/> 
+
+
+
+<exercise label="mcq-statically-typed">
+  <statement>
+    <p>The statement <em>‘Java is a statically typed language’</em> means:</p>
+  </statement>
+  <choices>
+    <choice correct="no">
+      <statement><p>Java is case-sensitive.</p></statement>
+      <feedback><p>Incorrect. Case-sensitivity is associated only with names and character values stored in Java.</p></feedback>
+    </choice>
+    <choice correct="yes">
+      <statement><p>Java variables type needs to be declared before being used. </p></statement>
+      <feedback><p>Correct! You must declare the data type of a variable before it can be used. While you can convert the type of its value based on type-compatibility, e.g. converting a char value to an int value, the variable itself will be fixed to a certain type. </p></feedback>
+    </choice>
+     <choice correct="no">
+      <statement><p> Java identifier naming must follow naming-conventions.</p></statement>
+      <feedback><p>Incorrect! Naming conventions are used only to make your code readable.</p></feedback>
+    </choice>
+     <choice correct="no">
+      <statement><p>All of the above.</p></statement>
+      <feedback><p>Incorrect! This feature is specific to Java's data types.</p></feedback>
+    </choice>
+  </choices>
+</exercise>
+ 
+<exercise label="mcq-immutable">
+  <statement>
+    <p>What does the statement <em>‘strings are immutable in Java’</em> mean?</p>
+  </statement>
+  <choices>
+    <choice correct="no">
+      <statement><p>Once the string variable is assigned a string value, its value cannot be changed.</p></statement>
+      <feedback><p>Incorrect! The fact that you have String variables, their values can always be 'varied'.</p></feedback>
+    </choice>
+    <choice correct="no">
+      <statement><p>Strings once created cannot be erased from the memory . </p></statement>
+      <feedback><p>Incorrect! While you cannot erase a specific String from memory through your program, it gets automatically cleared when no longer being used, by Java's garbage-collection operation as part of its memory management. </p></feedback>
+    </choice>
+     <choice correct="yes">
+      <statement><p> When the value of a string variable is changed, Java internally uses a new memory location to store the new value instead of changing the old value.</p></statement>
+      <feedback><p>Correct!</p></feedback>
+    </choice>
+     <choice correct="no">
+      <statement><p>All of the above.</p></statement>
+      <feedback><p>Incorrect! The immutability of String is related to how every time you change it, it begins to point to a new location that has the changed value. </p></feedback>
+    </choice>
+  </choices>
+</exercise>
+ 
+
+</section>

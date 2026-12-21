@@ -1,0 +1,16 @@
+@startuml NameSorter
+skinparam classAttributeIconSize 0
+skinparam class {
+    BackgroundColor white
+    ArrowColor green
+    BorderColor black
+}
+class NameSorter {
+    input: Scanner
+    {static}main(args: String[]): void
+    sortAndSearch(Strings: String[], searchString: String): int
+    toTitleCase(name: String): String
+    getNameInputs(n: int): String[]
+
+}
+@enduml

@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-06-01-lab-01-namesorter" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Lab 1</title>
+
+    <p>    In this lab, you will learn to use Console I/O, Strings, Arrays, and Loops </p>
+
+
+<paragraphs>
+<title>Problem statement</title>
+<p> Write a program that takes n number of names as strings, prints them out in alphabetically sorted order, and then searches for a name input by the user in the sorted strings. The user may enter the names in upper or lower case as shown in Scenario 1 &amp; 2. In other words, your program should be case-insensitive. If the name is not found, the output should be as shown in Scenario 3. If the number of names to store as  entered by user is 0 or a negative number, then the program should simply print ‘GoodBye!’ and exit  as shown in Scenario 4.
+</p>
+</paragraphs>
+
+<p> The console I/O for all these four scenarios are shown below. </p>
+
+<paragraphs>
+    <title>Scenario 1: n = 3; Same case search string found</title>
+<pre>
+    *** How many names to store? ***
+    3
+    Enter name 1
+    Jason
+    Enter name 2
+    Christine
+    Enter name 3
+    Angela
+    *** Enter the name to search ***
+    Angela
+    *** Names in sorted order ***
+    1. Angela
+    2. Christine
+    3. Jason
+    Angela found at position 1
+</pre>
+</paragraphs>
+
+<paragraphs>
+    <title>Scenario 2: n=3;  Different case Search string found </title>
+<pre>
+    *** How many names to store? ***
+    3
+    Enter name 1
+    Eric
+    Enter name 2
+    anthony
+    Enter name 3
+    jesse
+    *** Enter the name to search ***
+    Anthony
+    *** Names in sorted order ***
+    1. Anthony
+    2. Eric
+    3. Jesse
+    Anthony found at position 1
+
+</pre>
+</paragraphs>
+
+<paragraphs>
+    <title>Scenario 3: n = 3. Search String not found </title>
+<pre>
+    *** How many names to store? ***
+    3
+    Enter name 1
+    Qais
+    Enter name 2
+    Colin
+    Enter name 3
+    Fritz
+    *** Enter the name to search ***
+    Ann
+    *** Names in sorted order ***
+    1. Colin
+    2. Fritz
+    3. Qais
+    Sorry! Ann not found!
+</pre>
+</paragraphs>
+
+<paragraphs>
+    <title>Scenario 4: n = 0 </title>
+<pre>
+    *** How many names to store? ***
+    0
+    Good Bye!
+
+</pre>
+</paragraphs>
+
+
+
+<paragraphs>
+    <title>Solution Design</title>
+
+    <p>
+        The program has one class NameSorter() that has three methods as shown in the class diagram below. </p>
+    <p>
+
+    The main() method gets the program started, and takes user inputs and prints some output. It invokes the getNameInputs() and sortAndSearch() methods as needed. While main() method is fully coded for you, you need to write the code for the remaining two methods. The specifications for these two methods is provided in the NameSorter.java file as comments.
+    </p>
+
+    <p><em>Hint: To sort the names, look up java docs to find a class named Arrays and its method sort().  <url href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/Arrays.html">Here</url> is the link. </em></p>
+
+    <image source="images/NameSorter.png" width="60%">
+        <shortdescription>NameSorter class diagram</shortdescription>
+        
+    </image>
+
+
+
+
+
+
+<p>Here is the code file with some starter code to help you get started. Fill in the code where it says <em>//write your code here</em>.</p>
+<p><alert>Note that the package name is lab1</alert>.</p>
+
+<listing xml:id="lab1">
+    <title>NameSorter</title>
+    <program xml:id="NameSorter" interactive="activecode" language="java">
+    <code>
+    package lab1;
+
+    import java.util.Scanner;
+
+    /**NameSorter class takes n number of names in the form of string inputs 
+    * from the user. It then asks user for which name to search for. 
+    * It sorts the names entered by the user, and then prints the 
+    * position of the search-name in the sorted list of the names, 
+    * if it is found.
+    */
+
+    public class NameSorter {
+        Scanner input = new Scanner(System.in);
+        
+        /**getNameInputs takes an int parameter n and creates an array of size n. 
+        * It then asks user to Enter n names that get stored in the array. 
+        * It uses the helper method toTitleCase() to convert all names to Title case. 
+        * It returns the array filled with names entered by the user.
+        */
+        String[] getNameInputs(int n) {
+            //write your code here
+            return null;
+        }
+        
+        /**toTitleCase() takes one string argument as name and returns the string in title case. 
+        * If the name is null or the string is empty, it returns null.
+        */
+        String toTitleCase(String name) {
+            //write your code here
+            return null;
+        }
+
+        /**sortAndSearch() takes two arguments. The first is an array of strings and the second
+        * is a searchString. The method first sorts the array in increasing alphabetical order, 
+        * and prints it in that order.
+        * It then searches for the searchString in a case-insensitive way. If the searchString is found,
+        * it returns the position of the searchString according to the sorted list. 
+        * If it is not found, then it returns -1.
+        */
+        int sortAndsearch(String[] strings, String searchString) {
+            //write your code here
+            return 0;
+        }
+
+        /**DO NOT CHANGE THIS METHOD */
+        public static void main(String[] args) {
+            NameSorter ns = new NameSorter();
+            System.out.println("*** How many names to store? ***");
+            int n = ns.input.nextInt();
+            if (n > 0) {
+                String[] names = ns.getNameInputs(n);
+                System.out.println("*** Enter the name to search ***");
+                String name = ns.input.next();
+                int position = ns.sortAndsearch(names, name);
+                if (position >=0 ) System.out.println(name + " found at position " + (position+1));
+                else System.out.println("Sorry! " + name + " not found!");
+            } else System.out.println("Good Bye!");
+        }
+    }
+    </code>
+    </program>
+    </listing>
+
+
+    <p>Test your program with the following JUnit test cases. </p>
+
+    <listing xml:id="lab1-test">
+        <title>NameSorter Test Cases</title>
+        <program xml:id="NameSorter-test" interactive="activecode" language="java">
+        <code>
+        package lab1;
+
+        import static org.junit.Assert.*;
+
+        import org.junit.Test;
+
+        public class TestNameSorter {
+            NameSorter nameSorter = new NameSorter();
+            String[] names = {"Lisa", "Sarah", "Ben", "Adam", "Ryan"};
+            
+            @Test
+            public void test1_sortAndSearchExistingNameSameCase() {
+                int position = nameSorter.sortAndsearch(names, "Ben");
+                assertEquals("Test search existing name same case", 1, position);
+            }
+            
+            @Test
+            public void test2_sortAndSearchExistingNameDifferentCase() {
+                int position = nameSorter.sortAndsearch(names, "ben");
+                assertEquals("Test search existing name different case", 1, position);
+            }
+            
+            @Test
+            public void test3_sortAndSearchMissingName() {
+                int position = nameSorter.sortAndsearch(names, "Ann");
+                assertEquals("Test search missing name", -1, position);
+            }
+            
+            @Test
+            public void test4_sortAndSearchNullName() {
+                int position = nameSorter.sortAndsearch(names, null);
+                assertEquals("Test search null name", -1, position);
+            }
+
+            @Test
+            public void test5_sortAndSearchNullArray() {
+                String[] names = null;
+                int position = nameSorter.sortAndsearch(names, null);
+                assertEquals("Test search null array", -1, position);
+            }
+            
+            @Test
+            public void test6_toTitleCaseFromAllLower() {
+                assertEquals("Test all lower case input", "Lisa", nameSorter.toTitleCase("lisa"));
+            }
+            
+            @Test
+            public void test7_toTitleCaseFromAllUpper() {
+                assertEquals("Test all upper case input", "Lisa", nameSorter.toTitleCase("LISA"));
+            }
+            
+            @Test
+            public void test8_toTitleCaseFromTitle() {
+                assertEquals("Test title case input", "Lisa", nameSorter.toTitleCase("Lisa"));
+            }
+            
+            @Test
+            public void test9_toTitleCaseNull() {
+                assertEquals("Test null input", null, nameSorter.toTitleCase(null));
+            }
+            
+            @Test
+            public void test10_toTitleCaseEmpty() {
+                assertEquals("Test null input", null, nameSorter.toTitleCase(""));
+            }    
+        }
+        </code>
+        </program>
+        </listing>
+
+
+
+    
+</paragraphs>
+</section>

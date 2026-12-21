@@ -18,6 +18,8 @@
     <xi:include href="./ch-02-main-method.ptx" />
     <xi:include href="./ch-03-datatypes.ptx" />
     <xi:include href="./ch-04-lab-0b.ptx" />
+    <xi:include href="./ch-05-reference-datatype.ptx" />
+    <xi:include href="./ch-06-lab-01.ptx"/>
 
 
 

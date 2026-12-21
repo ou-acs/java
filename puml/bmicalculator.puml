@@ -6,9 +6,9 @@ skinparam class {
     BorderColor black
 }
 class BMICalculator {
+    {static}main(args: String[]): void
     calculateBMI(weight: float, height: float): float
     calculateRoundedBMI(weight:float, height: float): int
     findBMIStatus(bmi: float): String
-    main(args: String[]): void
 }
 @enduml
