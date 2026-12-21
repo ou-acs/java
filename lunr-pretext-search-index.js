@@ -7,15 +7,15 @@ var ptx_lunr_docs = [
   "type": "Preface",
   "number": "",
   "title": "Preface",
-  "body": " This book is a collection of learning materials that I used for over 10 years when I taught Java to grad students at Heinz College, CMU. Heinz has moved on to Python, so now I can share this with anyone who wishes to learn or revisit Java.  The courses I taught comprised much more than what is available in this book, such as videos from LinkedIn Learning or other reading materials that are copyrighted and cannot be included here. So the book is not comprehensive and has many gaps between one lesson to the next. I will continue to plug those gaps whenever I can.  "
+  "body": " This book is a collection of learning materials that I used for over 10 years when I taught Java to grad students at Heinz College, CMU. Heinz has moved on to Python, so now I can share this with anyone who wishes to learn or revisit Java. This is work in progress as I continue to add materials one chapter at a time.  The courses I taught comprised much more than what is available in this book, such as videos from LinkedIn Learning or other reading materials that are copyrighted and cannot be included here. So the book is not comprehensive and has many gaps between one lesson to the next. I will continue to plug those gaps whenever I can.  "
 },
 {
   "id": "front-colophon",
   "level": "1",
   "url": "front-colophon.html",
-  "type": "Colophon",
+  "type": "Copyright",
   "number": "",
-  "title": "Colophon",
+  "title": "Copyright",
   "body": "  "
 },
 {
@@ -136,12 +136,102 @@ var ptx_lunr_docs = [
   "body": " BMI Calculator Test Cases   package lab0b; import static org.junit.Assert.*; import org.junit.Test; public class TestBMICalculator { BMICalculator bmiCalc = new BMICalculator(); @Test public void test1_CalculateBMI() { assertEquals(\"Test calc BMI\", 25.845589, bmiCalc.calculateBMI(170, 68), 0.000001); } @Test public void test2_CalculateRoundedBMI() { assertEquals(\"Test rounded BMI\", 26, bmiCalc.calculateRoundedBMI(170, 68)); } @Test public void test3_FindBMIStatus_Underweight() { assertEquals(\"Test BMI status\", \"Underweight\", bmiCalc.findBMIStatus(18)); } @Test public void test4_FindBMIStatus_Normal() { assertEquals(\"Test BMI status\", \"Normal\", bmiCalc.findBMIStatus(20)); } @Test public void test5_FindBMIStatus_Overweight() { assertEquals(\"Test BMI status\", \"Overweight\", bmiCalc.findBMIStatus(25)); } @Test public void test6_FindBMIStatus_Obese() { assertEquals(\"Test BMI status\", \"Obese\", bmiCalc.findBMIStatus(30)); } }   "
 },
 {
+  "id": "sec-05-01-reference-datatype",
+  "level": "1",
+  "url": "sec-05-01-reference-datatype.html",
+  "type": "Section",
+  "number": "5.1",
+  "title": "Reference Data Types",
+  "body": " Reference Data Types  Video: Reference Data Types     The statement ‘Java is a statically typed language’ means:     Java is case-sensitive.  Incorrect. Case-sensitivity is associated only with names and character values stored in Java.    Java variables type needs to be declared before being used.  Correct! You must declare the data type of a variable before it can be used. While you can convert the type of its value based on type-compatibility, e.g. converting a char value to an int value, the variable itself will be fixed to a certain type.    Java identifier naming must follow naming-conventions.  Incorrect! Naming conventions are used only to make your code readable.    All of the above.  Incorrect! This feature is specific to Java's data types.       What does the statement ‘strings are immutable in Java’ mean?     Once the string variable is assigned a string value, its value cannot be changed.  Incorrect! The fact that you have String variables, their values can always be 'varied'.    Strings once created cannot be erased from the memory .  Incorrect! While you cannot erase a specific String from memory through your program, it gets automatically cleared when no longer being used, by Java's garbage-collection operation as part of its memory management.    When the value of a string variable is changed, Java internally uses a new memory location to store the new value instead of changing the old value.  Correct!    All of the above.  Incorrect! The immutability of String is related to how every time you change it, it begins to point to a new location that has the changed value.     "
+},
+{
+  "id": "mcq-statically-typed",
+  "level": "2",
+  "url": "sec-05-01-reference-datatype.html#mcq-statically-typed",
+  "type": "Checkpoint",
+  "number": "5.1.1",
+  "title": "",
+  "body": "  The statement ‘Java is a statically typed language’ means:     Java is case-sensitive.  Incorrect. Case-sensitivity is associated only with names and character values stored in Java.    Java variables type needs to be declared before being used.  Correct! You must declare the data type of a variable before it can be used. While you can convert the type of its value based on type-compatibility, e.g. converting a char value to an int value, the variable itself will be fixed to a certain type.    Java identifier naming must follow naming-conventions.  Incorrect! Naming conventions are used only to make your code readable.    All of the above.  Incorrect! This feature is specific to Java's data types.    "
+},
+{
+  "id": "mcq-immutable",
+  "level": "2",
+  "url": "sec-05-01-reference-datatype.html#mcq-immutable",
+  "type": "Checkpoint",
+  "number": "5.1.2",
+  "title": "",
+  "body": "  What does the statement ‘strings are immutable in Java’ mean?     Once the string variable is assigned a string value, its value cannot be changed.  Incorrect! The fact that you have String variables, their values can always be 'varied'.    Strings once created cannot be erased from the memory .  Incorrect! While you cannot erase a specific String from memory through your program, it gets automatically cleared when no longer being used, by Java's garbage-collection operation as part of its memory management.    When the value of a string variable is changed, Java internally uses a new memory location to store the new value instead of changing the old value.  Correct!    All of the above.  Incorrect! The immutability of String is related to how every time you change it, it begins to point to a new location that has the changed value.    "
+},
+{
+  "id": "sec-05-02-more-wrappers",
+  "level": "1",
+  "url": "sec-05-02-more-wrappers.html",
+  "type": "Section",
+  "number": "5.2",
+  "title": "More Wrappers",
+  "body": " More Wrappers  Video: More Wrappers     What will the following code print?    String string = \"One , 1\"; String[] array = string.split(\",\"); int number = Integer.parseInt(array[1]); System.out.println(number);       One  Incorrect! Note that there are some spaces around comma, and also One is not at index 1.    1  Incorrect! Note that there are some spaces around comma.    One 1  Incorrect! Note that the 2nd statement is splitting the string, and there are some spaces around comma.    It will throw an error.  Correct! There are some spaces around comma which need to be trimmed before the number at index 1 can be converted to int.       Given the following code, what needs to be done to fix it?    String string = \"One , 1\"; String[] array = string.split(\",\"); int number = Integer.parseInt(array[1]); System.out.println(number);       No need to change anything. This code works!  Incorrect! This code will throw a NumberFormatException at run time. Note that there are extra spaces around comma in the string that need to be trimmed.    Change string.split(\",\") to string.split(\"\\,\")  Incorrect! As was shown in the video, the regex for comma doesn't require a backslash.    Change Integer.parseInt(array[1]) to Integer.parseInt(array[2]).  Incorrect! The array index is correct. It is the spaces around the comma that need to be trimmed.    Change Integer.parseInt(array[1]) to Integer.parseInt(array[1].trim())  Correct! Remember to do this every time you read string data and you need to extract numbers out of it.       In the following code, two variables i and bi are defined. Then i is incremented by the value stored in bi, as shown. Now you need to increment the value stored in bi by i. What would be the correct code statement to do that?    BigInteger bi = new BigInteger(\"10\"); int i = 10; i = i + bi.intValue();       bi = bi + i;  Incorrect! Remember that BigInteger does arithmetic by using its methods, such as add(), and not using operators such as +.    bi = bi.add(i);  Incorrect! bi.add() method takes BigInteger as a parameter and not an int.    bi = bi.add(BigInteger.valueOf(i));  Correct!    bi = bi + new BigInteger(i);  Incorrect! Remember that BigInteger does arithmetic by using its methods, such as add(), and not using operators such as +.     "
+},
+{
+  "id": "mcq-parseint",
+  "level": "2",
+  "url": "sec-05-02-more-wrappers.html#mcq-parseint",
+  "type": "Checkpoint",
+  "number": "5.2.1",
+  "title": "",
+  "body": "  What will the following code print?    String string = \"One , 1\"; String[] array = string.split(\",\"); int number = Integer.parseInt(array[1]); System.out.println(number);       One  Incorrect! Note that there are some spaces around comma, and also One is not at index 1.    1  Incorrect! Note that there are some spaces around comma.    One 1  Incorrect! Note that the 2nd statement is splitting the string, and there are some spaces around comma.    It will throw an error.  Correct! There are some spaces around comma which need to be trimmed before the number at index 1 can be converted to int.    "
+},
+{
+  "id": "mcq-trim",
+  "level": "2",
+  "url": "sec-05-02-more-wrappers.html#mcq-trim",
+  "type": "Checkpoint",
+  "number": "5.2.3",
+  "title": "",
+  "body": "  Given the following code, what needs to be done to fix it?    String string = \"One , 1\"; String[] array = string.split(\",\"); int number = Integer.parseInt(array[1]); System.out.println(number);       No need to change anything. This code works!  Incorrect! This code will throw a NumberFormatException at run time. Note that there are extra spaces around comma in the string that need to be trimmed.    Change string.split(\",\") to string.split(\"\\,\")  Incorrect! As was shown in the video, the regex for comma doesn't require a backslash.    Change Integer.parseInt(array[1]) to Integer.parseInt(array[2]).  Incorrect! The array index is correct. It is the spaces around the comma that need to be trimmed.    Change Integer.parseInt(array[1]) to Integer.parseInt(array[1].trim())  Correct! Remember to do this every time you read string data and you need to extract numbers out of it.    "
+},
+{
+  "id": "mcq-big-integer",
+  "level": "2",
+  "url": "sec-05-02-more-wrappers.html#mcq-big-integer",
+  "type": "Checkpoint",
+  "number": "5.2.5",
+  "title": "",
+  "body": "  In the following code, two variables i and bi are defined. Then i is incremented by the value stored in bi, as shown. Now you need to increment the value stored in bi by i. What would be the correct code statement to do that?    BigInteger bi = new BigInteger(\"10\"); int i = 10; i = i + bi.intValue();       bi = bi + i;  Incorrect! Remember that BigInteger does arithmetic by using its methods, such as add(), and not using operators such as +.    bi = bi.add(i);  Incorrect! bi.add() method takes BigInteger as a parameter and not an int.    bi = bi.add(BigInteger.valueOf(i));  Correct!    bi = bi + new BigInteger(i);  Incorrect! Remember that BigInteger does arithmetic by using its methods, such as add(), and not using operators such as +.    "
+},
+{
+  "id": "sec-06-01-lab-01-namesorter",
+  "level": "1",
+  "url": "sec-06-01-lab-01-namesorter.html",
+  "type": "Section",
+  "number": "6.1",
+  "title": "Lab 1",
+  "body": " Lab 1  In this lab, you will learn to use Console I\/O, Strings, Arrays, and Loops   Problem statement  Write a program that takes n number of names as strings, prints them out in alphabetically sorted order, and then searches for a name input by the user in the sorted strings. The user may enter the names in upper or lower case as shown in Scenario 1 & 2. In other words, your program should be case-insensitive. If the name is not found, the output should be as shown in Scenario 3. If the number of names to store as entered by user is 0 or a negative number, then the program should simply print ‘GoodBye!’ and exit as shown in Scenario 4.   The console I\/O for all these four scenarios are shown below.   Scenario 1: n = 3; Same case search string found  *** How many names to store? *** 3 Enter name 1 Jason Enter name 2 Christine Enter name 3 Angela *** Enter the name to search *** Angela *** Names in sorted order *** 1. Angela 2. Christine 3. Jason Angela found at position 1    Scenario 2: n=3; Different case Search string found  *** How many names to store? *** 3 Enter name 1 Eric Enter name 2 anthony Enter name 3 jesse *** Enter the name to search *** Anthony *** Names in sorted order *** 1. Anthony 2. Eric 3. Jesse Anthony found at position 1    Scenario 3: n = 3. Search String not found  *** How many names to store? *** 3 Enter name 1 Qais Enter name 2 Colin Enter name 3 Fritz *** Enter the name to search *** Ann *** Names in sorted order *** 1. Colin 2. Fritz 3. Qais Sorry! Ann not found!    Scenario 4: n = 0  *** How many names to store? *** 0 Good Bye!    Solution Design  The program has one class NameSorter() that has three methods as shown in the class diagram below.  The main() method gets the program started, and takes user inputs and prints some output. It invokes the getNameInputs() and sortAndSearch() methods as needed. While main() method is fully coded for you, you need to write the code for the remaining two methods. The specifications for these two methods is provided in the NameSorter.java file as comments.  Hint: To sort the names, look up java docs to find a class named Arrays and its method sort(). Here is the link.   NameSorter class diagram   Here is the code file with some starter code to help you get started. Fill in the code where it says \/\/write your code here .  Note that the package name is lab1 .   NameSorter   package lab1; import java.util.Scanner; \/**NameSorter class takes n number of names in the form of string inputs * from the user. It then asks user for which name to search for. * It sorts the names entered by the user, and then prints the * position of the search-name in the sorted list of the names, * if it is found. *\/ public class NameSorter { Scanner input = new Scanner(System.in); \/**getNameInputs takes an int parameter n and creates an array of size n. * It then asks user to Enter n names that get stored in the array. * It uses the helper method toTitleCase() to convert all names to Title case. * It returns the array filled with names entered by the user. *\/ String[] getNameInputs(int n) { \/\/write your code here return null; } \/**toTitleCase() takes one string argument as name and returns the string in title case. * If the name is null or the string is empty, it returns null. *\/ String toTitleCase(String name) { \/\/write your code here return null; } \/**sortAndSearch() takes two arguments. The first is an array of strings and the second * is a searchString. The method first sorts the array in increasing alphabetical order, * and prints it in that order. * It then searches for the searchString in a case-insensitive way. If the searchString is found, * it returns the position of the searchString according to the sorted list. * If it is not found, then it returns -1. *\/ int sortAndsearch(String[] strings, String searchString) { \/\/write your code here return 0; } \/**DO NOT CHANGE THIS METHOD *\/ public static void main(String[] args) { NameSorter ns = new NameSorter(); System.out.println(\"*** How many names to store? ***\"); int n = ns.input.nextInt(); if (n > 0) { String[] names = ns.getNameInputs(n); System.out.println(\"*** Enter the name to search ***\"); String name = ns.input.next(); int position = ns.sortAndsearch(names, name); if (position >=0 ) System.out.println(name + \" found at position \" + (position+1)); else System.out.println(\"Sorry! \" + name + \" not found!\"); } else System.out.println(\"Good Bye!\"); } }    Test your program with the following JUnit test cases.   NameSorter Test Cases   package lab1; import static org.junit.Assert.*; import org.junit.Test; public class TestNameSorter { NameSorter nameSorter = new NameSorter(); String[] names = {\"Lisa\", \"Sarah\", \"Ben\", \"Adam\", \"Ryan\"}; @Test public void test1_sortAndSearchExistingNameSameCase() { int position = nameSorter.sortAndsearch(names, \"Ben\"); assertEquals(\"Test search existing name same case\", 1, position); } @Test public void test2_sortAndSearchExistingNameDifferentCase() { int position = nameSorter.sortAndsearch(names, \"ben\"); assertEquals(\"Test search existing name different case\", 1, position); } @Test public void test3_sortAndSearchMissingName() { int position = nameSorter.sortAndsearch(names, \"Ann\"); assertEquals(\"Test search missing name\", -1, position); } @Test public void test4_sortAndSearchNullName() { int position = nameSorter.sortAndsearch(names, null); assertEquals(\"Test search null name\", -1, position); } @Test public void test5_sortAndSearchNullArray() { String[] names = null; int position = nameSorter.sortAndsearch(names, null); assertEquals(\"Test search null array\", -1, position); } @Test public void test6_toTitleCaseFromAllLower() { assertEquals(\"Test all lower case input\", \"Lisa\", nameSorter.toTitleCase(\"lisa\")); } @Test public void test7_toTitleCaseFromAllUpper() { assertEquals(\"Test all upper case input\", \"Lisa\", nameSorter.toTitleCase(\"LISA\")); } @Test public void test8_toTitleCaseFromTitle() { assertEquals(\"Test title case input\", \"Lisa\", nameSorter.toTitleCase(\"Lisa\")); } @Test public void test9_toTitleCaseNull() { assertEquals(\"Test null input\", null, nameSorter.toTitleCase(null)); } @Test public void test10_toTitleCaseEmpty() { assertEquals(\"Test null input\", null, nameSorter.toTitleCase(\"\")); } }     "
+},
+{
+  "id": "lab1",
+  "level": "2",
+  "url": "sec-06-01-lab-01-namesorter.html#lab1",
+  "type": "Listing",
+  "number": "6.1.1",
+  "title": "NameSorter",
+  "body": " NameSorter   package lab1; import java.util.Scanner; \/**NameSorter class takes n number of names in the form of string inputs * from the user. It then asks user for which name to search for. * It sorts the names entered by the user, and then prints the * position of the search-name in the sorted list of the names, * if it is found. *\/ public class NameSorter { Scanner input = new Scanner(System.in); \/**getNameInputs takes an int parameter n and creates an array of size n. * It then asks user to Enter n names that get stored in the array. * It uses the helper method toTitleCase() to convert all names to Title case. * It returns the array filled with names entered by the user. *\/ String[] getNameInputs(int n) { \/\/write your code here return null; } \/**toTitleCase() takes one string argument as name and returns the string in title case. * If the name is null or the string is empty, it returns null. *\/ String toTitleCase(String name) { \/\/write your code here return null; } \/**sortAndSearch() takes two arguments. The first is an array of strings and the second * is a searchString. The method first sorts the array in increasing alphabetical order, * and prints it in that order. * It then searches for the searchString in a case-insensitive way. If the searchString is found, * it returns the position of the searchString according to the sorted list. * If it is not found, then it returns -1. *\/ int sortAndsearch(String[] strings, String searchString) { \/\/write your code here return 0; } \/**DO NOT CHANGE THIS METHOD *\/ public static void main(String[] args) { NameSorter ns = new NameSorter(); System.out.println(\"*** How many names to store? ***\"); int n = ns.input.nextInt(); if (n > 0) { String[] names = ns.getNameInputs(n); System.out.println(\"*** Enter the name to search ***\"); String name = ns.input.next(); int position = ns.sortAndsearch(names, name); if (position >=0 ) System.out.println(name + \" found at position \" + (position+1)); else System.out.println(\"Sorry! \" + name + \" not found!\"); } else System.out.println(\"Good Bye!\"); } }   "
+},
+{
+  "id": "lab1-test",
+  "level": "2",
+  "url": "sec-06-01-lab-01-namesorter.html#lab1-test",
+  "type": "Listing",
+  "number": "6.1.2",
+  "title": "NameSorter Test Cases",
+  "body": " NameSorter Test Cases   package lab1; import static org.junit.Assert.*; import org.junit.Test; public class TestNameSorter { NameSorter nameSorter = new NameSorter(); String[] names = {\"Lisa\", \"Sarah\", \"Ben\", \"Adam\", \"Ryan\"}; @Test public void test1_sortAndSearchExistingNameSameCase() { int position = nameSorter.sortAndsearch(names, \"Ben\"); assertEquals(\"Test search existing name same case\", 1, position); } @Test public void test2_sortAndSearchExistingNameDifferentCase() { int position = nameSorter.sortAndsearch(names, \"ben\"); assertEquals(\"Test search existing name different case\", 1, position); } @Test public void test3_sortAndSearchMissingName() { int position = nameSorter.sortAndsearch(names, \"Ann\"); assertEquals(\"Test search missing name\", -1, position); } @Test public void test4_sortAndSearchNullName() { int position = nameSorter.sortAndsearch(names, null); assertEquals(\"Test search null name\", -1, position); } @Test public void test5_sortAndSearchNullArray() { String[] names = null; int position = nameSorter.sortAndsearch(names, null); assertEquals(\"Test search null array\", -1, position); } @Test public void test6_toTitleCaseFromAllLower() { assertEquals(\"Test all lower case input\", \"Lisa\", nameSorter.toTitleCase(\"lisa\")); } @Test public void test7_toTitleCaseFromAllUpper() { assertEquals(\"Test all upper case input\", \"Lisa\", nameSorter.toTitleCase(\"LISA\")); } @Test public void test8_toTitleCaseFromTitle() { assertEquals(\"Test title case input\", \"Lisa\", nameSorter.toTitleCase(\"Lisa\")); } @Test public void test9_toTitleCaseNull() { assertEquals(\"Test null input\", null, nameSorter.toTitleCase(null)); } @Test public void test10_toTitleCaseEmpty() { assertEquals(\"Test null input\", null, nameSorter.toTitleCase(\"\")); } }   "
+},
+{
   "id": "backmatter-2",
   "level": "1",
   "url": "backmatter-2.html",
-  "type": "Colophon",
+  "type": "Copyright",
   "number": "",
-  "title": "Colophon",
+  "title": "Copyright",
   "body": " This book was authored in PreTeXt .  "
 }
 ]
