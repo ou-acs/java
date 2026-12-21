@@ -25,7 +25,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "1.1",
   "title": "Lab setup",
-  "body": " Lab setup  In this lab, you will get your computer ready and tested for future labs in this course by getting your Java and Eclipse installed and running, familiarizing yourself with Eclipse IDE, project, and packages, and understanding how to perform test-driven development using Junit library. Here are the steps:  Install Java JDK: https:\/\/www.oracle.com\/java\/technologies\/downloads\/   Install Eclipse: https:\/\/eclipseide.org\/   Create Workspace: Open Eclipse. It will ask you to create a Workspace. Enter a name for the folder where you want to store your java files.  Eclipse workspace creation     Create Project: Create a project called Labs in Eclipse (File -> New -> Java Project). You will use this for rest of the course. If you are using Java version 9 or higher, Eclipse will ask you if you want to create a Module or module-info file. Make sure you choose NOT to create a module or module-info file.   Eclipse workspace creation      Now watch the following video to learn more about the lab setup and test-driven development approach used in this course.   Here is the code file with some starter code to help you get started. Fill in the code where it says \/\/write your code here .  Note that the package name is lab0a .   Calculator   package lab0a; import java.util.Scanner; public class Calculator { int add(int x, int y) { \/\/write your code here return 0; } int subtract(int x, int y) { \/\/write your code here return 0; } int multiply (int x, int y) { \/\/write your code here return 0; } int divide(int x, int y) { \/\/write your code here return 0; } \/**DO NOT CHANGE THIS METHOD **\/ public static void main(String[] args) { Calculator calc = new Calculator(); Scanner input = new Scanner(System.in); System.out.println(\"Enter x\"); int x = input.nextInt(); System.out.println(\"Enter y\"); int y = input.nextInt(); System.out.printf(\"x + y = %d%n\", calc.add(x, y)); System.out.printf(\"x - y = %d%n\", calc.subtract(x, y)); System.out.printf(\"x * y = %d%n\", calc.multiply(x, y)); System.out.printf(\"x \/ y = %d%n\", calc.divide(x, y)); input.close(); } }    Test your program with the following JUnit test cases.   Calculator Test Cases   package lab0a; import static org.junit.Assert.*; import org.junit.Before; import org.junit.Test; public class TestCalculator { Calculator calc = new Calculator(); @Test public void test1_testAdd() { assertEquals(\"Test add\", 4, calc.add(2, 2)); } @Test public void test2_testSubtract() { assertEquals(\"Test subtract\", 0, calc.subtract(2, 2)); } @Test public void test3_testMultiply() { assertEquals(\"Test multiply\", 4, calc.multiply(2, 2)); } @Test public void test4_testDivide() { assertEquals(\"Test divide\", 1, calc.divide(2, 2)); } @Test public void test4_testDivideByZero() { assertEquals(\"Test divide by zero\", 0, calc.divide(2, 0)); } }    "
+  "body": " Lab setup   Setup the dev environment  In this lab, you will get your computer ready and tested for future labs in this course by getting your Java and Eclipse installed and running, familiarizing yourself with Eclipse IDE, project, and packages, and understanding how to perform test-driven development using Junit library. Here are the steps:  Install Java JDK: https:\/\/www.oracle.com\/java\/technologies\/downloads\/   Install Eclipse: https:\/\/eclipseide.org\/   Create Workspace: Open Eclipse. It will ask you to create a Workspace. Enter a name for the folder where you want to store your java files.  Eclipse workspace creation     Create Project: Create a project called Labs in Eclipse (File -> New -> Java Project). You will use this for rest of the course. If you are using Java version 9 or higher, Eclipse will ask you if you want to create a Module or module-info file. Make sure you choose NOT to create a module or module-info file.   Eclipse workspace creation       Now watch the following video to learn more about the lab setup and test-driven development approach used in this course.   Here is the code file with some starter code to help you get started. Fill in the code where it says \/\/write your code here .  Note that the package name is lab0a .   Calculator   package lab0a; import java.util.Scanner; public class Calculator { int add(int x, int y) { \/\/write your code here return 0; } int subtract(int x, int y) { \/\/write your code here return 0; } int multiply (int x, int y) { \/\/write your code here return 0; } int divide(int x, int y) { \/\/write your code here return 0; } \/**DO NOT CHANGE THIS METHOD **\/ public static void main(String[] args) { Calculator calc = new Calculator(); Scanner input = new Scanner(System.in); System.out.println(\"Enter x\"); int x = input.nextInt(); System.out.println(\"Enter y\"); int y = input.nextInt(); System.out.printf(\"x + y = %d%n\", calc.add(x, y)); System.out.printf(\"x - y = %d%n\", calc.subtract(x, y)); System.out.printf(\"x * y = %d%n\", calc.multiply(x, y)); System.out.printf(\"x \/ y = %d%n\", calc.divide(x, y)); input.close(); } }    Test your program with the following JUnit test cases.   Calculator Test Cases   package lab0a; import static org.junit.Assert.*; import org.junit.Before; import org.junit.Test; public class TestCalculator { Calculator calc = new Calculator(); @Test public void test1_testAdd() { assertEquals(\"Test add\", 4, calc.add(2, 2)); } @Test public void test2_testSubtract() { assertEquals(\"Test subtract\", 0, calc.subtract(2, 2)); } @Test public void test3_testMultiply() { assertEquals(\"Test multiply\", 4, calc.multiply(2, 2)); } @Test public void test4_testDivide() { assertEquals(\"Test divide\", 1, calc.divide(2, 2)); } @Test public void test4_testDivideByZero() { assertEquals(\"Test divide by zero\", 0, calc.divide(2, 0)); } }    "
 },
 {
   "id": "lab-0a",
@@ -70,7 +70,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "3.1",
   "title": "Primitive Data Types",
-  "body": " Primitive Data Types  Video: Primitive Data Types     Match the data type with its correct category. Integral here means whole numbers whereas Floating means numbers with fractions.     int  byte  short  long  Integral    float  double  Floating    Text    Reference       When porting a Java program from one platform (say Windows) to another (say Unix), what needs to be done about data types?     If data type sizes are different for the new platform, then the program may need some modifications.  Incorrect! Remember, Java is 'write once, run anywhere' because JVM takes care of data-type related issues.    Nothing needs to be done as JVM will take care of data-type differences.  Correct! JVM takes care of converting to the underlying operating system's data types.    Java written for one platform cannot be run on any other platform.  Incorrect! Remember, Java is 'write once, run anywhere' because JVM takes care of data-type related issues.    None of the above.  Incorrect! Remember, Java is 'write once, run anywhere' because JVM takes care of data-type related issues.     "
+  "body": " Primitive Data Types  Video: Primitive Data Types     Match the data type with its correct category. Integral here means whole numbers whereas Floating means numbers with fractions. Drag the data type on the left to the correct box on the right.     int  byte  short  long  Integral    float  double  Floating    Text    Reference       When porting a Java program from one platform (say Windows) to another (say Unix), what needs to be done about data types?     If data type sizes are different for the new platform, then the program may need some modifications.  Incorrect! Remember, Java is 'write once, run anywhere' because JVM takes care of data-type related issues.    Nothing needs to be done as JVM will take care of data-type differences.  Correct! JVM takes care of converting to the underlying operating system's data types.    Java written for one platform cannot be run on any other platform.  Incorrect! Remember, Java is 'write once, run anywhere' because JVM takes care of data-type related issues.    None of the above.  Incorrect! Remember, Java is 'write once, run anywhere' because JVM takes care of data-type related issues.     "
 },
 {
   "id": "matching-datatype-1",
@@ -79,7 +79,7 @@ var ptx_lunr_docs = [
   "type": "Checkpoint",
   "number": "3.1.1",
   "title": "",
-  "body": "  Match the data type with its correct category. Integral here means whole numbers whereas Floating means numbers with fractions.     int  byte  short  long  Integral    float  double  Floating    Text    Reference    "
+  "body": "  Match the data type with its correct category. Integral here means whole numbers whereas Floating means numbers with fractions. Drag the data type on the left to the correct box on the right.     int  byte  short  long  Integral    float  double  Floating    Text    Reference    "
 },
 {
   "id": "mcq-platform",
@@ -224,6 +224,87 @@ var ptx_lunr_docs = [
   "number": "6.1.2",
   "title": "NameSorter Test Cases",
   "body": " NameSorter Test Cases   package lab1; import static org.junit.Assert.*; import org.junit.Test; public class TestNameSorter { NameSorter nameSorter = new NameSorter(); String[] names = {\"Lisa\", \"Sarah\", \"Ben\", \"Adam\", \"Ryan\"}; @Test public void test1_sortAndSearchExistingNameSameCase() { int position = nameSorter.sortAndsearch(names, \"Ben\"); assertEquals(\"Test search existing name same case\", 1, position); } @Test public void test2_sortAndSearchExistingNameDifferentCase() { int position = nameSorter.sortAndsearch(names, \"ben\"); assertEquals(\"Test search existing name different case\", 1, position); } @Test public void test3_sortAndSearchMissingName() { int position = nameSorter.sortAndsearch(names, \"Ann\"); assertEquals(\"Test search missing name\", -1, position); } @Test public void test4_sortAndSearchNullName() { int position = nameSorter.sortAndsearch(names, null); assertEquals(\"Test search null name\", -1, position); } @Test public void test5_sortAndSearchNullArray() { String[] names = null; int position = nameSorter.sortAndsearch(names, null); assertEquals(\"Test search null array\", -1, position); } @Test public void test6_toTitleCaseFromAllLower() { assertEquals(\"Test all lower case input\", \"Lisa\", nameSorter.toTitleCase(\"lisa\")); } @Test public void test7_toTitleCaseFromAllUpper() { assertEquals(\"Test all upper case input\", \"Lisa\", nameSorter.toTitleCase(\"LISA\")); } @Test public void test8_toTitleCaseFromTitle() { assertEquals(\"Test title case input\", \"Lisa\", nameSorter.toTitleCase(\"Lisa\")); } @Test public void test9_toTitleCaseNull() { assertEquals(\"Test null input\", null, nameSorter.toTitleCase(null)); } @Test public void test10_toTitleCaseEmpty() { assertEquals(\"Test null input\", null, nameSorter.toTitleCase(\"\")); } }   "
+},
+{
+  "id": "sec-07-quiz-01",
+  "level": "1",
+  "url": "sec-07-quiz-01.html",
+  "type": "Section",
+  "number": "7.1",
+  "title": "Quiz 1",
+  "body": " Quiz 1    What will print after the following piece of code is executed?    int a = 3; int b = 5; int c = (a++) + (++b) System.out.println(a +\", \" + b + \", \", + c);       3, 5, 8  Incorrect!    4, 6, 10  Incorrect!    4, 6, 9  Correct!    4, 6, 8  Incorrect!       Given the following code, when will the while-loop exit?    boolean flag = false; int guess = 0; Scanner input = new Scanner(System.in); while (flag) { System.out.println(\"Guess a number between 0 an 9\"); guess = input.nextInt(); switch (guess) { case 8: flag = !flag; break; default: continue; } } input.close();       When user will input 8.  Correct!    When user will input any number between 0 an 9.  Incorrect!    This loop will never exit.  Incorrect!    It is hard to tell as we do not know what the user will enter.  Incorrect!       We know that int data type in Java can hold 4 bytes. Based on that how many bytes can the following data type hold? Drag the data type on the left to the correct box on the right.     Integer  4    BigInteger  As long as any String data    8    Depends on the operating system    Depends on Java version       Select the statement(s) that will print when following code is executed and user enters 'pm'.    Scanner input = new Scanner(System.in); System.out.println(\"Is it AM or PM\"?); switch (input.next()) { case \"AM\": case \"am\": System.out.println(\"Good morning!\"); case \"PM\": case \"pm\": System.out.prinltn(\"Good evening!\"); default: System.out.println(\"Good bye!\"); } input.close();       Good morning!  Incorrect!    Good evening!  Correct!    Good bye!  Correct!    Nothing will print.  Incorrect!       What will print when the following loop is executed?    for (int i = 0; ; i++){ System.out.println(i + \" \"); if (i % 2 == 0) break; }       0  Correct!    0 1  Incorrect!    0 1 2  Incorrect!    This is an infinite loop.  Incorrect!       Given the code below, which of the following statements is correct?    public class StringUser { public static void main(String[] args){ String s1 = \"Hello \"; String s2 = \"World\"; s1 = s1.concat(s2); } }       The new string \"Hello World\" will overwrite old string \"Hello\" in the memory.  Incorrect!    s1 will point both to the old \"Hello\" string and \"World\" string.  Incorrect!    A new string \"Hello World\" will be created in memory and s1 will point to this new string.  Correct!    String s2 will be moved next to string s1's location in the memory to make \"Hello World\".  Incorrect!       Which of the following provides highest precision when dealing with real numbers?     Primitive type float  Incorrect!    Primitive type double  Incorrect!    Wrapper class Double  Incorrect!    Wrapper class Float  Incorrect!    Wrapper class BigInteger  Incorrect!    Wrapper class BigDecimal  Correct!       What does the statement 'Java is a statically typed language' mean?     Java has 'static' as one of its data types  Incorrect!    Java requires 'public static void main(String[] args) in all programs  Incorrect!    Java requires the data-type of variables to be declared before being used  Correct!    Java data types can be changed as long as they are declared static  Incorrect!     "
+},
+{
+  "id": "mcq-operator",
+  "level": "2",
+  "url": "sec-07-quiz-01.html#mcq-operator",
+  "type": "Checkpoint",
+  "number": "7.1.1",
+  "title": "",
+  "body": "  What will print after the following piece of code is executed?    int a = 3; int b = 5; int c = (a++) + (++b) System.out.println(a +\", \" + b + \", \", + c);       3, 5, 8  Incorrect!    4, 6, 10  Incorrect!    4, 6, 9  Correct!    4, 6, 8  Incorrect!    "
+},
+{
+  "id": "mcq-loop1",
+  "level": "2",
+  "url": "sec-07-quiz-01.html#mcq-loop1",
+  "type": "Checkpoint",
+  "number": "7.1.3",
+  "title": "",
+  "body": "  Given the following code, when will the while-loop exit?    boolean flag = false; int guess = 0; Scanner input = new Scanner(System.in); while (flag) { System.out.println(\"Guess a number between 0 an 9\"); guess = input.nextInt(); switch (guess) { case 8: flag = !flag; break; default: continue; } } input.close();       When user will input 8.  Correct!    When user will input any number between 0 an 9.  Incorrect!    This loop will never exit.  Incorrect!    It is hard to tell as we do not know what the user will enter.  Incorrect!    "
+},
+{
+  "id": "matching-Integer",
+  "level": "2",
+  "url": "sec-07-quiz-01.html#matching-Integer",
+  "type": "Checkpoint",
+  "number": "7.1.5",
+  "title": "",
+  "body": "  We know that int data type in Java can hold 4 bytes. Based on that how many bytes can the following data type hold? Drag the data type on the left to the correct box on the right.     Integer  4    BigInteger  As long as any String data    8    Depends on the operating system    Depends on Java version    "
+},
+{
+  "id": "mcq-switch",
+  "level": "2",
+  "url": "sec-07-quiz-01.html#mcq-switch",
+  "type": "Checkpoint",
+  "number": "7.1.6",
+  "title": "",
+  "body": "  Select the statement(s) that will print when following code is executed and user enters 'pm'.    Scanner input = new Scanner(System.in); System.out.println(\"Is it AM or PM\"?); switch (input.next()) { case \"AM\": case \"am\": System.out.println(\"Good morning!\"); case \"PM\": case \"pm\": System.out.prinltn(\"Good evening!\"); default: System.out.println(\"Good bye!\"); } input.close();       Good morning!  Incorrect!    Good evening!  Correct!    Good bye!  Correct!    Nothing will print.  Incorrect!    "
+},
+{
+  "id": "mcq-loop2",
+  "level": "2",
+  "url": "sec-07-quiz-01.html#mcq-loop2",
+  "type": "Checkpoint",
+  "number": "7.1.8",
+  "title": "",
+  "body": "  What will print when the following loop is executed?    for (int i = 0; ; i++){ System.out.println(i + \" \"); if (i % 2 == 0) break; }       0  Correct!    0 1  Incorrect!    0 1 2  Incorrect!    This is an infinite loop.  Incorrect!    "
+},
+{
+  "id": "mcq-string",
+  "level": "2",
+  "url": "sec-07-quiz-01.html#mcq-string",
+  "type": "Checkpoint",
+  "number": "7.1.10",
+  "title": "",
+  "body": "  Given the code below, which of the following statements is correct?    public class StringUser { public static void main(String[] args){ String s1 = \"Hello \"; String s2 = \"World\"; s1 = s1.concat(s2); } }       The new string \"Hello World\" will overwrite old string \"Hello\" in the memory.  Incorrect!    s1 will point both to the old \"Hello\" string and \"World\" string.  Incorrect!    A new string \"Hello World\" will be created in memory and s1 will point to this new string.  Correct!    String s2 will be moved next to string s1's location in the memory to make \"Hello World\".  Incorrect!    "
+},
+{
+  "id": "mcq-precision",
+  "level": "2",
+  "url": "sec-07-quiz-01.html#mcq-precision",
+  "type": "Checkpoint",
+  "number": "7.1.12",
+  "title": "",
+  "body": "  Which of the following provides highest precision when dealing with real numbers?     Primitive type float  Incorrect!    Primitive type double  Incorrect!    Wrapper class Double  Incorrect!    Wrapper class Float  Incorrect!    Wrapper class BigInteger  Incorrect!    Wrapper class BigDecimal  Correct!    "
+},
+{
+  "id": "mcq-statically-typed-2",
+  "level": "2",
+  "url": "sec-07-quiz-01.html#mcq-statically-typed-2",
+  "type": "Checkpoint",
+  "number": "7.1.13",
+  "title": "",
+  "body": "  What does the statement 'Java is a statically typed language' mean?     Java has 'static' as one of its data types  Incorrect!    Java requires 'public static void main(String[] args) in all programs  Incorrect!    Java requires the data-type of variables to be declared before being used  Correct!    Java data types can be changed as long as they are declared static  Incorrect!    "
 },
 {
   "id": "backmatter-2",
