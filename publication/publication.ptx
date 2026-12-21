@@ -223,6 +223,7 @@
   <!-- @design-width is an integer, default 600, used as the base when  -->
   <!--   a percentage width for an interactive must become pixels.      -->
   <html>
+  <analytics google-gst="G-45Q4LZGSCN"/>
   <!-- Replace the <html> tag above with the one below to try these-->
   <!--
     <html

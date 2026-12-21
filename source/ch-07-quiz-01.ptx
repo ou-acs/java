@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <chapter xml:id="ch-07-quiz-01" xmlns:xi="http://www.w3.org/2001/XInclude">
-  <title>Lab 1</title>
+  <title>Quiz 1</title>
 
   <!-- include sections -->
   <xi:include href="sec-07-quiz-01.ptx" />
