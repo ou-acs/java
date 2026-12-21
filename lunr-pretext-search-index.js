@@ -232,7 +232,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "7.1",
   "title": "Quiz 1",
-  "body": " Quiz 1    What will print after the following piece of code is executed?    int a = 3; int b = 5; int c = (a++) + (++b) System.out.println(a +\", \" + b + \", \", + c);       3, 5, 8  Incorrect!    4, 6, 10  Incorrect!    4, 6, 9  Correct!    4, 6, 8  Incorrect!       Given the following code, when will the while-loop exit?    boolean flag = false; int guess = 0; Scanner input = new Scanner(System.in); while (flag) { System.out.println(\"Guess a number between 0 an 9\"); guess = input.nextInt(); switch (guess) { case 8: flag = !flag; break; default: continue; } } input.close();       When user will input 8.  Correct!    When user will input any number between 0 an 9.  Incorrect!    This loop will never exit.  Incorrect!    It is hard to tell as we do not know what the user will enter.  Incorrect!       We know that int data type in Java can hold 4 bytes. Based on that how many bytes can the following data type hold? Drag the data type on the left to the correct box on the right.     Integer  4    BigInteger  As long as any String data    8    Depends on the operating system    Depends on Java version       Select the statement(s) that will print when following code is executed and user enters 'pm'.    Scanner input = new Scanner(System.in); System.out.println(\"Is it AM or PM\"?); switch (input.next()) { case \"AM\": case \"am\": System.out.println(\"Good morning!\"); case \"PM\": case \"pm\": System.out.prinltn(\"Good evening!\"); default: System.out.println(\"Good bye!\"); } input.close();       Good morning!  Incorrect!    Good evening!  Correct!    Good bye!  Correct!    Nothing will print.  Incorrect!       What will print when the following loop is executed?    for (int i = 0; ; i++){ System.out.println(i + \" \"); if (i % 2 == 0) break; }       0  Correct!    0 1  Incorrect!    0 1 2  Incorrect!    This is an infinite loop.  Incorrect!       Given the code below, which of the following statements is correct?    public class StringUser { public static void main(String[] args){ String s1 = \"Hello \"; String s2 = \"World\"; s1 = s1.concat(s2); } }       The new string \"Hello World\" will overwrite old string \"Hello\" in the memory.  Incorrect!    s1 will point both to the old \"Hello\" string and \"World\" string.  Incorrect!    A new string \"Hello World\" will be created in memory and s1 will point to this new string.  Correct!    String s2 will be moved next to string s1's location in the memory to make \"Hello World\".  Incorrect!       Which of the following provides highest precision when dealing with real numbers?     Primitive type float  Incorrect!    Primitive type double  Incorrect!    Wrapper class Double  Incorrect!    Wrapper class Float  Incorrect!    Wrapper class BigInteger  Incorrect!    Wrapper class BigDecimal  Correct!       What does the statement 'Java is a statically typed language' mean?     Java has 'static' as one of its data types  Incorrect!    Java requires 'public static void main(String[] args) in all programs  Incorrect!    Java requires the data-type of variables to be declared before being used  Correct!    Java data types can be changed as long as they are declared static  Incorrect!     "
+  "body": " Quiz 1    What will print after the following piece of code is executed?   int a = 3; int b = 5; int c = (a++) + (++b) System.out.println(a +\", \" + b + \", \", + c);      3, 5, 8  Incorrect!    4, 6, 10  Incorrect!    4, 6, 9  Correct!    4, 6, 8  Incorrect!       Given the following code, when will the while-loop exit?   boolean flag = false; int guess = 0; Scanner input = new Scanner(System.in); while (flag) { System.out.println(\"Guess a number between 0 an 9\"); guess = input.nextInt(); switch (guess) { case 8: flag = !flag; break; default: continue; } } input.close();      When user will input 8.  Correct!    When user will input any number between 0 an 9.  Incorrect!    This loop will never exit.  Incorrect!    It is hard to tell as we do not know what the user will enter.  Incorrect!       We know that int data type in Java can hold 4 bytes. Based on that how many bytes can the following data type hold? Drag the data type on the left to the correct box on the right.     Integer  4    BigInteger  As long as any String data    8    Depends on the operating system    Depends on Java version       Select the statement(s) that will print when following code is executed and user enters 'pm'.   Scanner input = new Scanner(System.in); System.out.println(\"Is it AM or PM\"?); switch (input.next()) { case \"AM\": case \"am\": System.out.println(\"Good morning!\"); case \"PM\": case \"pm\": System.out.prinltn(\"Good evening!\"); default: System.out.println(\"Good bye!\"); } input.close();      Good morning!  Incorrect!    Good evening!  Correct!    Good bye!  Correct!    Nothing will print.  Incorrect!       What will print when the following loop is executed?   for (int i = 0; ; i++){ System.out.println(i + \" \"); if (i % 2 == 0) break; }      0  Correct!    0 1  Incorrect!    0 1 2  Incorrect!    This is an infinite loop.  Incorrect!       Given the code below, which of the following statements is correct?   public class StringUser { public static void main(String[] args){ String s1 = \"Hello \"; String s2 = \"World\"; s1 = s1.concat(s2); } }      The new string \"Hello World\" will overwrite old string \"Hello\" in the memory.  Incorrect!    s1 will point both to the old \"Hello\" string and \"World\" string.  Incorrect!    A new string \"Hello World\" will be created in memory and s1 will point to this new string.  Correct!    String s2 will be moved next to string s1's location in the memory to make \"Hello World\".  Incorrect!       Which of the following provides highest precision when dealing with real numbers?     Primitive type float  Incorrect!    Primitive type double  Incorrect!    Wrapper class Double  Incorrect!    Wrapper class Float  Incorrect!    Wrapper class BigInteger  Incorrect!    Wrapper class BigDecimal  Correct!       What does the statement 'Java is a statically typed language' mean?     Java has 'static' as one of its data types  Incorrect!    Java requires 'public static void main(String[] args) in all programs  Incorrect!    Java requires the data-type of variables to be declared before being used  Correct!    Java data types can be changed as long as they are declared static  Incorrect!     "
 },
 {
   "id": "mcq-operator",
@@ -241,23 +241,23 @@ var ptx_lunr_docs = [
   "type": "Checkpoint",
   "number": "7.1.1",
   "title": "",
-  "body": "  What will print after the following piece of code is executed?    int a = 3; int b = 5; int c = (a++) + (++b) System.out.println(a +\", \" + b + \", \", + c);       3, 5, 8  Incorrect!    4, 6, 10  Incorrect!    4, 6, 9  Correct!    4, 6, 8  Incorrect!    "
+  "body": "  What will print after the following piece of code is executed?   int a = 3; int b = 5; int c = (a++) + (++b) System.out.println(a +\", \" + b + \", \", + c);      3, 5, 8  Incorrect!    4, 6, 10  Incorrect!    4, 6, 9  Correct!    4, 6, 8  Incorrect!    "
 },
 {
   "id": "mcq-loop1",
   "level": "2",
   "url": "sec-07-quiz-01.html#mcq-loop1",
   "type": "Checkpoint",
-  "number": "7.1.3",
+  "number": "7.1.2",
   "title": "",
-  "body": "  Given the following code, when will the while-loop exit?    boolean flag = false; int guess = 0; Scanner input = new Scanner(System.in); while (flag) { System.out.println(\"Guess a number between 0 an 9\"); guess = input.nextInt(); switch (guess) { case 8: flag = !flag; break; default: continue; } } input.close();       When user will input 8.  Correct!    When user will input any number between 0 an 9.  Incorrect!    This loop will never exit.  Incorrect!    It is hard to tell as we do not know what the user will enter.  Incorrect!    "
+  "body": "  Given the following code, when will the while-loop exit?   boolean flag = false; int guess = 0; Scanner input = new Scanner(System.in); while (flag) { System.out.println(\"Guess a number between 0 an 9\"); guess = input.nextInt(); switch (guess) { case 8: flag = !flag; break; default: continue; } } input.close();      When user will input 8.  Correct!    When user will input any number between 0 an 9.  Incorrect!    This loop will never exit.  Incorrect!    It is hard to tell as we do not know what the user will enter.  Incorrect!    "
 },
 {
   "id": "matching-Integer",
   "level": "2",
   "url": "sec-07-quiz-01.html#matching-Integer",
   "type": "Checkpoint",
-  "number": "7.1.5",
+  "number": "7.1.3",
   "title": "",
   "body": "  We know that int data type in Java can hold 4 bytes. Based on that how many bytes can the following data type hold? Drag the data type on the left to the correct box on the right.     Integer  4    BigInteger  As long as any String data    8    Depends on the operating system    Depends on Java version    "
 },
@@ -266,34 +266,34 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-07-quiz-01.html#mcq-switch",
   "type": "Checkpoint",
-  "number": "7.1.6",
+  "number": "7.1.4",
   "title": "",
-  "body": "  Select the statement(s) that will print when following code is executed and user enters 'pm'.    Scanner input = new Scanner(System.in); System.out.println(\"Is it AM or PM\"?); switch (input.next()) { case \"AM\": case \"am\": System.out.println(\"Good morning!\"); case \"PM\": case \"pm\": System.out.prinltn(\"Good evening!\"); default: System.out.println(\"Good bye!\"); } input.close();       Good morning!  Incorrect!    Good evening!  Correct!    Good bye!  Correct!    Nothing will print.  Incorrect!    "
+  "body": "  Select the statement(s) that will print when following code is executed and user enters 'pm'.   Scanner input = new Scanner(System.in); System.out.println(\"Is it AM or PM\"?); switch (input.next()) { case \"AM\": case \"am\": System.out.println(\"Good morning!\"); case \"PM\": case \"pm\": System.out.prinltn(\"Good evening!\"); default: System.out.println(\"Good bye!\"); } input.close();      Good morning!  Incorrect!    Good evening!  Correct!    Good bye!  Correct!    Nothing will print.  Incorrect!    "
 },
 {
   "id": "mcq-loop2",
   "level": "2",
   "url": "sec-07-quiz-01.html#mcq-loop2",
   "type": "Checkpoint",
-  "number": "7.1.8",
+  "number": "7.1.5",
   "title": "",
-  "body": "  What will print when the following loop is executed?    for (int i = 0; ; i++){ System.out.println(i + \" \"); if (i % 2 == 0) break; }       0  Correct!    0 1  Incorrect!    0 1 2  Incorrect!    This is an infinite loop.  Incorrect!    "
+  "body": "  What will print when the following loop is executed?   for (int i = 0; ; i++){ System.out.println(i + \" \"); if (i % 2 == 0) break; }      0  Correct!    0 1  Incorrect!    0 1 2  Incorrect!    This is an infinite loop.  Incorrect!    "
 },
 {
   "id": "mcq-string",
   "level": "2",
   "url": "sec-07-quiz-01.html#mcq-string",
   "type": "Checkpoint",
-  "number": "7.1.10",
+  "number": "7.1.6",
   "title": "",
-  "body": "  Given the code below, which of the following statements is correct?    public class StringUser { public static void main(String[] args){ String s1 = \"Hello \"; String s2 = \"World\"; s1 = s1.concat(s2); } }       The new string \"Hello World\" will overwrite old string \"Hello\" in the memory.  Incorrect!    s1 will point both to the old \"Hello\" string and \"World\" string.  Incorrect!    A new string \"Hello World\" will be created in memory and s1 will point to this new string.  Correct!    String s2 will be moved next to string s1's location in the memory to make \"Hello World\".  Incorrect!    "
+  "body": "  Given the code below, which of the following statements is correct?   public class StringUser { public static void main(String[] args){ String s1 = \"Hello \"; String s2 = \"World\"; s1 = s1.concat(s2); } }      The new string \"Hello World\" will overwrite old string \"Hello\" in the memory.  Incorrect!    s1 will point both to the old \"Hello\" string and \"World\" string.  Incorrect!    A new string \"Hello World\" will be created in memory and s1 will point to this new string.  Correct!    String s2 will be moved next to string s1's location in the memory to make \"Hello World\".  Incorrect!    "
 },
 {
   "id": "mcq-precision",
   "level": "2",
   "url": "sec-07-quiz-01.html#mcq-precision",
   "type": "Checkpoint",
-  "number": "7.1.12",
+  "number": "7.1.7",
   "title": "",
   "body": "  Which of the following provides highest precision when dealing with real numbers?     Primitive type float  Incorrect!    Primitive type double  Incorrect!    Wrapper class Double  Incorrect!    Wrapper class Float  Incorrect!    Wrapper class BigInteger  Incorrect!    Wrapper class BigDecimal  Correct!    "
 },
@@ -302,7 +302,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-07-quiz-01.html#mcq-statically-typed-2",
   "type": "Checkpoint",
-  "number": "7.1.13",
+  "number": "7.1.8",
   "title": "",
   "body": "  What does the statement 'Java is a statically typed language' mean?     Java has 'static' as one of its data types  Incorrect!    Java requires 'public static void main(String[] args) in all programs  Incorrect!    Java requires the data-type of variables to be declared before being used  Correct!    Java data types can be changed as long as they are declared static  Incorrect!    "
 },
