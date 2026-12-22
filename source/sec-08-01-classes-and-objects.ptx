@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-08-01-classes-and-objects" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Classes and Objects</title>
+
+  <introduction>
+    <p> Learn about what classes and objects are and check your understanding by taking the self-assessment quiz. </p>
+  </introduction>
+
+  <p> Video: Classes and Objects </p>
+
+  <video youtube="cNrV_5-wepg"/> 
+
+  <exercise label="mcq-classes">
+  <statement>
+    <p>Which of the following is the correct meaning of the word ‘Class’?</p>
+  </statement>
+  <choices>
+    <choice correct="no">
+      <statement><p>Variable.</p></statement>
+      <feedback><p>Incorrect! Variable could be of any type, and not necessarily a class. </p></feedback>
+    </choice>
+    <choice correct="no">
+      <statement><p>Object </p></statement>
+      <feedback><p>Incorrect! Object is an instance of a class. </p></feedback>
+    </choice>
+     <choice correct="yes">
+      <statement><p> Reference data type</p></statement>
+      <feedback><p>Correct! A class is a reference data type, as it provides the type of object whose reference it can hold. For example, String is a class, and when used to declare a variable, it points to an object that holds string data.</p></feedback>
+    </choice>
+  </choices>
+</exercise>
+ 
+ <exercise label="matching-strings">
+  <statement>
+    <p>Match the output of three print statements given in the code shown below by dragging the correct response from the left column to the box in the right column.</p>
+    <program xml:id="matching-strings" interactive="activecode" language="java">
+        <code>
+        public class Student {
+            String name, id, program; 
+            public void enrollStudent(String p) {
+                program = p;
+            }
+        }
+        public class Heinz { 
+            public static void main(String[] args) {
+                int numberOfStudents;
+                Student s1 = new Student();
+                System.out.println(s1.program); //statement 1
+                s1.enrollStudent("MISM");
+                System.out.println(s1.program);   //statement 2
+                System.out.println(numberOfStudents);  //statement 3
+            } 
+        }
+      </code>
+    </program>
+  </statement>
+
+  <matches>
+    <match>
+        <premise>null</premise>
+        <response>statement 1</response>
+    </match>
+    <match>
+        <premise>MISM</premise>
+        <response>statement 2</response>
+    </match>
+    <match>
+        <premise>Will give compile-time error</premise>
+        <response>statement 3</response>
+    </match>
+    <match>
+      <premise>Will give run-time error</premise>
+    </match>
+    <match>
+      <premise>0</premise>
+    </match>
+  </matches>
+</exercise>
+
+</section>
+
+

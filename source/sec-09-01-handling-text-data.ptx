@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-09-01-handling-text-data" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Handling Text Data</title>
+
+  <introduction>
+    <p> Learn how to handle input and output using Scanner and text files. </p>
+  </introduction>
+
+  <p> Video: Handling Text Data</p>
+
+  <video youtube="v8m33vAyFXA"/> 
+
+  <exercise label="mcq-stringbuilder">
+  <statement>
+    <p>What will be the output of the following program?</p>
+        <program xml:id="mcq-stringbuilder" interactive="activecode" language="java">
+        <code>
+        Scanner tokens = new Scanner ("This is a String");
+        StringBuilder sb = new StringBuilder();
+        while (tokens.hasNext()) sb.append(tokens.next());
+        String[] array = sb.toString().split("\\s");
+        System.out.println(array.length);
+      </code>
+    </program>
+  </statement>
+  <choices>
+    <choice correct="yes">
+      <statement><p>1 </p></statement>
+      <feedback><p>Correct! Note that while adding tokens to StringBuilder sb, the space-delimiter was not added back into the String, so it will become "ThisisaString". </p></feedback>
+    </choice>
+    <choice correct="no">
+      <statement><p>4</p></statement>
+      <feedback><p>Incorrect! Note that while adding tokens to StringBuilder sb, the space-delimiter was not added back into the String, so it will become "ThisisaString".</p></feedback>
+    </choice>
+    <choice correct="no">
+      <statement><p>0</p></statement>
+      <feedback><p>Incorrect! While it may seem that the tokens scanner may have consumed all white-spaces as delimiters,it still has one full string that will get added to the array. </p></feedback>
+    </choice>
+  </choices>
+</exercise>
+
+<exercise label="mcq-formatspecifier">
+  <statement>
+    <p>What will be the output of the following program?</p>
+        <program xml:id="mcq-formatspecifier" interactive="activecode" language="java">
+        <code>
+        System.out.printf("Integer %d, double %f, some money $%4.2f, string %s%n", 3.2, 5, 6, "Hello");
+      </code>
+    </program>
+  </statement>
+  <choices>
+    <choice correct="no">
+      <statement><p>There is no problem. </p></statement>
+      <feedback><p>Incorrect! Well, there is a problem. Check the data-types of format specifiers and their corresponding data values. </p></feedback>
+    </choice>
+    <choice correct="no">
+      <statement><p>The number of format specifiers (5) do not match the number of values (4) </p></statement>
+      <feedback><p>Incorrect! Actually the number of format specifiers do match, as the fifth specifier %n means a new-line character and doesn't need a value.</p></feedback>
+    </choice>
+    <choice correct="yes">
+      <statement><p> The format specifier %d doesn't match with the first value 3.2 as it is not an integer </p></statement>
+      <feedback><p>Correct! The correct format specifier for printing 3.2 would be %f.  </p></feedback>
+    </choice>
+  </choices>
+</exercise>
+</section>

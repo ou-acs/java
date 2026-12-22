@@ -1,0 +1,13 @@
+@startuml Factorial
+skinparam classAttributeIconSize 0
+skinparam class {
+    BackgroundColor white
+    ArrowColor green
+    BorderColor black
+}
+class Factorial {
+    {static}main(args: String[]): void
+    calcFactorial(n: int): int
+    calcFactorial(n: BigInteger): BigInteger
+}
+@enduml

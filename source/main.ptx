@@ -21,6 +21,11 @@
     <xi:include href="./ch-05-reference-datatype.ptx" />
     <xi:include href="./ch-06-lab-01.ptx"/>
     <xi:include href="./ch-07-quiz-01.ptx"/>
+    <xi:include href="./ch-08-classes-and-objects.ptx"/>
+    <xi:include href="./ch-09-handling-text.ptx"/>
+    <xi:include href="./ch-10-lab.ptx"/>
+
+   
 
 
 

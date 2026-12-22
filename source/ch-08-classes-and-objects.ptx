@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<chapter xml:id="ch-08-classes-and-objects" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Classes and Objects</title>
+
+  <!-- include sections -->
+  <xi:include href="sec-08-01-classes-and-objects.ptx" />
+  <xi:include href="sec-08-02-passing-parameters.ptx"/>
+  <xi:include href="sec-08-03-stack-and-heap.ptx"/>
+
+</chapter>

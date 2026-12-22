@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-10-lab-02-factorial" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Lab 2</title>
+
+    <p>    In this lab, you will learn to use reference data type: BigInteger, loops, console input and output, and method overloading. </p>
+
+
+<paragraphs>
+<title>Problem statement</title>
+<p>  Write a program that takes an integer input n from the user and calculates factorials of numbers from 1 to n in two ways - first, using int as the data type and second, using BigInteger as the data type.
+</p>
+<p>
+    Factorial rules:
+</p>
+<p>
+    0! = 1
+</p>
+<p>
+    n! = n x (n-1)!
+</p>
+<p>
+    Factorial of a negative number is undetermined. So your program should print 1 whenever a negative number is passed to it.
+</p>
+<p>
+    The list of factorials for n &lt;= 15 is shown below. Notice when n &gt;= 13, n! values differ because int can handle only up to 2,147,483,647<fn>Can you find out at what value of n will n! run out of space if n! is stored in a variable of type ‘long’?</fn>. So you need to create a program that uses BigInteger data type to calculate factorials for n &gt;=13.  
+</p>
+</paragraphs>
+<p> The console I/O for all these four scenarios are shown below. </p>
+<paragraphs>
+    <title>Scenario 1</title>
+<pre>
+    Enter n
+    0
+    Factorial of 0 is 1
+</pre>
+</paragraphs>
+
+<paragraphs>
+    <title>Scenario 2</title>
+<pre>
+    Enter n
+    1
+    Factorial of 1 is 1
+</pre>
+</paragraphs>
+
+<paragraphs>
+    <title>Scenario 3</title>
+<pre>
+    Enter n
+    5
+    Factorial of 5 is 120
+</pre>
+</paragraphs>
+
+<paragraphs>
+    <title>Scenario 4</title>
+<pre>
+    Enter n
+    13
+    Factorial of 13 is 6,227,020,800
+</pre>
+</paragraphs>
+
+<paragraphs>
+    <title>Solution Design</title>
+
+    <p>
+         The program has one class Factorial that has three methods as shown in the diagram below. The calcFactorial() method is overloaded as one takes int and the other BigInteger as a parameter. </p>
+    
+
+    <image source="images/Factorial.png" width="50%">
+        <shortdescription>Factorial class diagram</shortdescription>
+        
+    </image>
+
+</paragraphs>
+
+
+
+
+<p>Here is the code file with some starter code to help you get started. Fill in the code where it says <em>//write your code here</em>.</p>
+<p><alert>Note that the package name is lab2</alert>.</p>
+
+<listing xml:id="lab2">
+    <title>NameSorter</title>
+    <program xml:id="Factorial" interactive="activecode" language="java">
+    <code>
+    package lab2;
+    import java.math.BigInteger;
+    /**Factorial class calculates factorial of a number of potentially unlimited size.
+    * It has an overloaded calcFactorial method, one with int and the other
+    * with BigInteger as a parameter.
+    * The main method takes user input as a number and then prints its factorial value
+    */
+    public class Factorial {
+        //DO NOT change the method signature
+        int calcFactorial(int n) {
+            //write your code here
+            return 0; //to be replaced with appropriate return statement
+        }
+        //DO NOT change the method signature
+        BigInteger calcFactorial(BigInteger n) {
+            //write your code here
+            return null; //to be replaced with appropriate return statement
+        }
+        public static void main(String[] args) {
+            int n = 0;
+            Factorial factorial = new Factorial();
+            //write the console I/O statements here
+            if (n &lt; 13)
+                System.out.printf("Factorial of %d is %,d%n", n, factorial.calcFactorial(n) );
+            else
+                System.out.printf("Factorial of %d is %,d%n", n, factorial.calcFactorial(BigInteger.valueOf(n)));
+        }
+    }
+
+    </code>
+    </program>
+    </listing>
+
+
+    <p>Test your program with the following JUnit test cases. </p>
+
+    <listing xml:id="lab2-test">
+        <title>Factorial Test Cases</title>
+        <program xml:id="factorial-test" interactive="activecode" language="java">
+        <code>
+        package lab2;
+
+        import static org.junit.Assert.*;
+        import java.math.BigInteger;
+        import org.junit.Test;
+        public class TestFactorial {
+            Factorial factorial = new Factorial();
+            @Test
+            public void test1_ZeroFactorial() {
+                assertEquals("Test 0!", 1, factorial.calcFactorial(0));
+            }
+            @Test
+            public void test2_NegativeFactorial() {
+                assertEquals("Test -2!", 1, factorial.calcFactorial(-2));
+            }
+            @Test
+            public void test3_LessThan13Factorial() {
+                assertEquals("Test 7!", 5040, factorial.calcFactorial(7));
+            }
+            @Test
+            public void test4_GreaterThan13Factorial() {
+                assertEquals("Test 15!", "1307674368000", factorial.calcFactorial(new
+                        BigInteger("15")).toString());
+            }
+        }
+        </code>
+        </program>
+        </listing>
+
+
+
+    
+
+</section>

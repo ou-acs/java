@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-08-03-stack-and-heap" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Stack and Heap</title>
+
+  <introduction>
+    <p> Learn about JVM's internal memory management using stack and heap. </p>
+  </introduction>
+
+  <p> Video: Stack and Heap </p>
+
+  <video youtube="https://youtu.be/EtP-yNrlNO8"/> 
+
+</section>

@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-08-02-passing-parameters" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Passing Parameters</title>
+
+  <introduction>
+    <p> Learn about how Java passes parameters across methods. </p>
+  </introduction>
+
+  <p> Video: Passing Parameters </p>
+
+  <video youtube="PYHNsXEVg0U"/> 
+
+ <exercise label="matching-swapper">
+  <statement>
+    <p>Match the value of x and y after the code shown below is executed by dragging the correct response from the left column to the box in the right column.</p>
+    <program xml:id="matching-swapper" interactive="activecode" language="java">
+        <code>
+        public class Swapper { 
+            public static void main(String[] args) {
+                int x = 1, y = 2;
+                swap(x, y);
+                System.out.println("x = " + x);
+                System.out.println("y = " + y);
+            } 
+            public static void swap (int x, int y) {
+                int temp = x;
+                x = y;
+                y = temp;
+            }
+        }
+      </code>
+    </program>
+  </statement>
+
+  <matches>
+    <match>
+        <premise>1</premise>
+        <response>x</response>
+    </match>
+    <match>
+        <premise>2</premise>
+        <response>y</response>
+    </match>
+    <match>
+      <premise>0</premise>
+    </match>
+  </matches>
+</exercise>
+
+<exercise label="mcq-swapper">
+  <statement>
+    <p>What will be the output of the following program?</p>
+        <program xml:id="mcq-swapper" interactive="activecode" language="java">
+        <code>
+        class Swapper{
+            public static void main(String[] args) {
+                int[] values = {1, 2};
+                swap(values);
+                System.out.print("values[0] = " + values[0]);
+                System.out.print(" values[1] = " + values[1]);
+            }
+            public static void swap(int[] values) {
+                int temp = values[0];
+                values[0] = values[1];
+                values[1] = temp;
+            }
+        }
+      </code>
+    </program>
+  </statement>
+  <choices>
+    <choice correct="no">
+      <statement><p>values[0] = 1 values[1] = 2 </p></statement>
+      <feedback><p>Incorrect! Note that when you invoke swap(values) in the main method, you are passing the memory location of values to the swap method. So the swap method has direct access to the array-elements at that location, and so it can change them. </p></feedback>
+    </choice>
+    <choice correct="yes">
+      <statement><p>values[0] = 2 values[1] = 1</p></statement>
+      <feedback><p>Correct! As the swap method gets the reference to the memory location where array elements are stored, it can change them.</p></feedback>
+    </choice>
+  </choices>
+</exercise>
+
+</section>
