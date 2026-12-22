@@ -307,6 +307,123 @@ var ptx_lunr_docs = [
   "body": "  What does the statement 'Java is a statically typed language' mean?     Java has 'static' as one of its data types  Incorrect!    Java requires 'public static void main(String[] args) in all programs  Incorrect!    Java requires the data-type of variables to be declared before being used  Correct!    Java data types can be changed as long as they are declared static  Incorrect!    "
 },
 {
+  "id": "sec-08-01-classes-and-objects",
+  "level": "1",
+  "url": "sec-08-01-classes-and-objects.html",
+  "type": "Section",
+  "number": "8.1",
+  "title": "Classes and Objects",
+  "body": " Classes and Objects   Learn about what classes and objects are and check your understanding by taking the self-assessment quiz.   Video: Classes and Objects     Which of the following is the correct meaning of the word ‘Class’?     Variable.  Incorrect! Variable could be of any type, and not necessarily a class.    Object  Incorrect! Object is an instance of a class.    Reference data type  Correct! A class is a reference data type, as it provides the type of object whose reference it can hold. For example, String is a class, and when used to declare a variable, it points to an object that holds string data.       Match the output of three print statements given in the code shown below by dragging the correct response from the left column to the box in the right column.   public class Student { String name, id, program; public void enrollStudent(String p) { program = p; } } public class Heinz { public static void main(String[] args) { int numberOfStudents; Student s1 = new Student(); System.out.println(s1.program); \/\/statement 1 s1.enrollStudent(\"MISM\"); System.out.println(s1.program); \/\/statement 2 System.out.println(numberOfStudents); \/\/statement 3 } }      null  statement 1    MISM  statement 2    Will give compile-time error  statement 3    Will give run-time error    0     "
+},
+{
+  "id": "mcq-classes",
+  "level": "2",
+  "url": "sec-08-01-classes-and-objects.html#mcq-classes",
+  "type": "Checkpoint",
+  "number": "8.1.1",
+  "title": "",
+  "body": "  Which of the following is the correct meaning of the word ‘Class’?     Variable.  Incorrect! Variable could be of any type, and not necessarily a class.    Object  Incorrect! Object is an instance of a class.    Reference data type  Correct! A class is a reference data type, as it provides the type of object whose reference it can hold. For example, String is a class, and when used to declare a variable, it points to an object that holds string data.    "
+},
+{
+  "id": "matching-strings",
+  "level": "2",
+  "url": "sec-08-01-classes-and-objects.html#matching-strings",
+  "type": "Checkpoint",
+  "number": "8.1.2",
+  "title": "",
+  "body": "  Match the output of three print statements given in the code shown below by dragging the correct response from the left column to the box in the right column.   public class Student { String name, id, program; public void enrollStudent(String p) { program = p; } } public class Heinz { public static void main(String[] args) { int numberOfStudents; Student s1 = new Student(); System.out.println(s1.program); \/\/statement 1 s1.enrollStudent(\"MISM\"); System.out.println(s1.program); \/\/statement 2 System.out.println(numberOfStudents); \/\/statement 3 } }      null  statement 1    MISM  statement 2    Will give compile-time error  statement 3    Will give run-time error    0    "
+},
+{
+  "id": "sec-08-02-passing-parameters",
+  "level": "1",
+  "url": "sec-08-02-passing-parameters.html",
+  "type": "Section",
+  "number": "8.2",
+  "title": "Passing Parameters",
+  "body": " Passing Parameters   Learn about how Java passes parameters across methods.   Video: Passing Parameters     Match the value of x and y after the code shown below is executed by dragging the correct response from the left column to the box in the right column.   public class Swapper { public static void main(String[] args) { int x = 1, y = 2; swap(x, y); System.out.println(\"x = \" + x); System.out.println(\"y = \" + y); } public static void swap (int x, int y) { int temp = x; x = y; y = temp; } }      1  x    2  y    0       What will be the output of the following program?   class Swapper{ public static void main(String[] args) { int[] values = {1, 2}; swap(values); System.out.print(\"values[0] = \" + values[0]); System.out.print(\" values[1] = \" + values[1]); } public static void swap(int[] values) { int temp = values[0]; values[0] = values[1]; values[1] = temp; } }      values[0] = 1 values[1] = 2  Incorrect! Note that when you invoke swap(values) in the main method, you are passing the memory location of values to the swap method. So the swap method has direct access to the array-elements at that location, and so it can change them.    values[0] = 2 values[1] = 1  Correct! As the swap method gets the reference to the memory location where array elements are stored, it can change them.     "
+},
+{
+  "id": "matching-swapper",
+  "level": "2",
+  "url": "sec-08-02-passing-parameters.html#matching-swapper",
+  "type": "Checkpoint",
+  "number": "8.2.1",
+  "title": "",
+  "body": "  Match the value of x and y after the code shown below is executed by dragging the correct response from the left column to the box in the right column.   public class Swapper { public static void main(String[] args) { int x = 1, y = 2; swap(x, y); System.out.println(\"x = \" + x); System.out.println(\"y = \" + y); } public static void swap (int x, int y) { int temp = x; x = y; y = temp; } }      1  x    2  y    0    "
+},
+{
+  "id": "mcq-swapper",
+  "level": "2",
+  "url": "sec-08-02-passing-parameters.html#mcq-swapper",
+  "type": "Checkpoint",
+  "number": "8.2.2",
+  "title": "",
+  "body": "  What will be the output of the following program?   class Swapper{ public static void main(String[] args) { int[] values = {1, 2}; swap(values); System.out.print(\"values[0] = \" + values[0]); System.out.print(\" values[1] = \" + values[1]); } public static void swap(int[] values) { int temp = values[0]; values[0] = values[1]; values[1] = temp; } }      values[0] = 1 values[1] = 2  Incorrect! Note that when you invoke swap(values) in the main method, you are passing the memory location of values to the swap method. So the swap method has direct access to the array-elements at that location, and so it can change them.    values[0] = 2 values[1] = 1  Correct! As the swap method gets the reference to the memory location where array elements are stored, it can change them.    "
+},
+{
+  "id": "sec-08-03-stack-and-heap",
+  "level": "1",
+  "url": "sec-08-03-stack-and-heap.html",
+  "type": "Section",
+  "number": "8.3",
+  "title": "Stack and Heap",
+  "body": " Stack and Heap   Learn about JVM's internal memory management using stack and heap.   Video: Stack and Heap   "
+},
+{
+  "id": "sec-09-01-handling-text-data",
+  "level": "1",
+  "url": "sec-09-01-handling-text-data.html",
+  "type": "Section",
+  "number": "9.1",
+  "title": "Handling Text Data",
+  "body": " Handling Text Data   Learn how to handle input and output using Scanner and text files.   Video: Handling Text Data     What will be the output of the following program?   Scanner tokens = new Scanner (\"This is a String\"); StringBuilder sb = new StringBuilder(); while (tokens.hasNext()) sb.append(tokens.next()); String[] array = sb.toString().split(\"\\\\s\"); System.out.println(array.length);      1  Correct! Note that while adding tokens to StringBuilder sb, the space-delimiter was not added back into the String, so it will become \"ThisisaString\".    4  Incorrect! Note that while adding tokens to StringBuilder sb, the space-delimiter was not added back into the String, so it will become \"ThisisaString\".    0  Incorrect! While it may seem that the tokens scanner may have consumed all white-spaces as delimiters,it still has one full string that will get added to the array.       What will be the output of the following program?   System.out.printf(\"Integer %d, double %f, some money $%4.2f, string %s%n\", 3.2, 5, 6, \"Hello\");      There is no problem.  Incorrect! Well, there is a problem. Check the data-types of format specifiers and their corresponding data values.    The number of format specifiers (5) do not match the number of values (4)  Incorrect! Actually the number of format specifiers do match, as the fifth specifier %n means a new-line character and doesn't need a value.    The format specifier %d doesn't match with the first value 3.2 as it is not an integer  Correct! The correct format specifier for printing 3.2 would be %f.     "
+},
+{
+  "id": "mcq-stringbuilder",
+  "level": "2",
+  "url": "sec-09-01-handling-text-data.html#mcq-stringbuilder",
+  "type": "Checkpoint",
+  "number": "9.1.1",
+  "title": "",
+  "body": "  What will be the output of the following program?   Scanner tokens = new Scanner (\"This is a String\"); StringBuilder sb = new StringBuilder(); while (tokens.hasNext()) sb.append(tokens.next()); String[] array = sb.toString().split(\"\\\\s\"); System.out.println(array.length);      1  Correct! Note that while adding tokens to StringBuilder sb, the space-delimiter was not added back into the String, so it will become \"ThisisaString\".    4  Incorrect! Note that while adding tokens to StringBuilder sb, the space-delimiter was not added back into the String, so it will become \"ThisisaString\".    0  Incorrect! While it may seem that the tokens scanner may have consumed all white-spaces as delimiters,it still has one full string that will get added to the array.    "
+},
+{
+  "id": "mcq-formatspecifier",
+  "level": "2",
+  "url": "sec-09-01-handling-text-data.html#mcq-formatspecifier",
+  "type": "Checkpoint",
+  "number": "9.1.2",
+  "title": "",
+  "body": "  What will be the output of the following program?   System.out.printf(\"Integer %d, double %f, some money $%4.2f, string %s%n\", 3.2, 5, 6, \"Hello\");      There is no problem.  Incorrect! Well, there is a problem. Check the data-types of format specifiers and their corresponding data values.    The number of format specifiers (5) do not match the number of values (4)  Incorrect! Actually the number of format specifiers do match, as the fifth specifier %n means a new-line character and doesn't need a value.    The format specifier %d doesn't match with the first value 3.2 as it is not an integer  Correct! The correct format specifier for printing 3.2 would be %f.    "
+},
+{
+  "id": "sec-10-lab-02-factorial",
+  "level": "1",
+  "url": "sec-10-lab-02-factorial.html",
+  "type": "Section",
+  "number": "10.1",
+  "title": "Lab 2",
+  "body": " Lab 2  In this lab, you will learn to use reference data type: BigInteger, loops, console input and output, and method overloading   Problem statement  Write a program that takes an integer input n from the user and calculates factorials of numbers from 1 to n in two ways - first, using int as the data type and second, using BigInteger as the data type.  Factorial rules:  0! = 1  n! = n x (n-1)!  Factorial of a negative number is undetermined. So your program should print 1 whenever a negative number is passed to it.  The list of factorials for n <= 15 is shown below. Notice when n >= 13, n! values differ because int can handle only up to 2,147,483,647 Can you find out at what value of n will n! run out of space if n! is stored in a variable of type ‘long’? . So you need to create a program that uses BigInteger data type to calculate factorials for n >=13.   The console I\/O for all these four scenarios are shown below.   Scenario 1  Enter n 0 Factorial of 0 is 1    Scenario 2  Enter n 1 Factorial of 1 is 1    Scenario 3  Enter n 5 Factorial of 5 is 120    Scenario 4  Enter n 13 Factorial of 13 is 6,227,020,800    Solution Design  The program has one class Factorial that has three methods as shown in the diagram below. The calcFactorial() method is overloaded as one takes int and the other BigInteger as a parameter.   Factorial class diagram    Here is the code file with some starter code to help you get started. Fill in the code where it says \/\/write your code here .  Note that the package name is lab2 .   NameSorter   package lab2; import java.math.BigInteger; \/**Factorial class calculates factorial of a number of potentially unlimited size. * It has an overloaded calcFactorial method, one with int and the other * with BigInteger as a parameter. * The main method takes user input as a number and then prints its factorial value *\/ public class Factorial { \/\/DO NOT change the method signature int calcFactorial(int n) { \/\/write your code here return 0; \/\/to be replaced with appropriate return statement } \/\/DO NOT change the method signature BigInteger calcFactorial(BigInteger n) { \/\/write your code here return null; \/\/to be replaced with appropriate return statement } public static void main(String[] args) { int n = 0; Factorial factorial = new Factorial(); \/\/write the console I\/O statements here if (n < 13) System.out.printf(\"Factorial of %d is %,d%n\", n, factorial.calcFactorial(n) ); else System.out.printf(\"Factorial of %d is %,d%n\", n, factorial.calcFactorial(BigInteger.valueOf(n))); } }    Test your program with the following JUnit test cases.   Factorial Test Cases   package lab2; import static org.junit.Assert.*; import java.math.BigInteger; import org.junit.Test; public class TestFactorial { Factorial factorial = new Factorial(); @Test public void test1_ZeroFactorial() { assertEquals(\"Test 0!\", 1, factorial.calcFactorial(0)); } @Test public void test2_NegativeFactorial() { assertEquals(\"Test -2!\", 1, factorial.calcFactorial(-2)); } @Test public void test3_LessThan13Factorial() { assertEquals(\"Test 7!\", 5040, factorial.calcFactorial(7)); } @Test public void test4_GreaterThan13Factorial() { assertEquals(\"Test 15!\", \"1307674368000\", factorial.calcFactorial(new BigInteger(\"15\")).toString()); } }    "
+},
+{
+  "id": "lab2",
+  "level": "2",
+  "url": "sec-10-lab-02-factorial.html#lab2",
+  "type": "Listing",
+  "number": "10.1.1",
+  "title": "NameSorter",
+  "body": " NameSorter   package lab2; import java.math.BigInteger; \/**Factorial class calculates factorial of a number of potentially unlimited size. * It has an overloaded calcFactorial method, one with int and the other * with BigInteger as a parameter. * The main method takes user input as a number and then prints its factorial value *\/ public class Factorial { \/\/DO NOT change the method signature int calcFactorial(int n) { \/\/write your code here return 0; \/\/to be replaced with appropriate return statement } \/\/DO NOT change the method signature BigInteger calcFactorial(BigInteger n) { \/\/write your code here return null; \/\/to be replaced with appropriate return statement } public static void main(String[] args) { int n = 0; Factorial factorial = new Factorial(); \/\/write the console I\/O statements here if (n < 13) System.out.printf(\"Factorial of %d is %,d%n\", n, factorial.calcFactorial(n) ); else System.out.printf(\"Factorial of %d is %,d%n\", n, factorial.calcFactorial(BigInteger.valueOf(n))); } }   "
+},
+{
+  "id": "lab2-test",
+  "level": "2",
+  "url": "sec-10-lab-02-factorial.html#lab2-test",
+  "type": "Listing",
+  "number": "10.1.2",
+  "title": "Factorial Test Cases",
+  "body": " Factorial Test Cases   package lab2; import static org.junit.Assert.*; import java.math.BigInteger; import org.junit.Test; public class TestFactorial { Factorial factorial = new Factorial(); @Test public void test1_ZeroFactorial() { assertEquals(\"Test 0!\", 1, factorial.calcFactorial(0)); } @Test public void test2_NegativeFactorial() { assertEquals(\"Test -2!\", 1, factorial.calcFactorial(-2)); } @Test public void test3_LessThan13Factorial() { assertEquals(\"Test 7!\", 5040, factorial.calcFactorial(7)); } @Test public void test4_GreaterThan13Factorial() { assertEquals(\"Test 15!\", \"1307674368000\", factorial.calcFactorial(new BigInteger(\"15\")).toString()); } }   "
+},
+{
   "id": "backmatter-2",
   "level": "1",
   "url": "backmatter-2.html",
