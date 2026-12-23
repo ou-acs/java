@@ -403,7 +403,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "10.1",
   "title": "Lab 2",
-  "body": " Lab 2  In this lab, you will learn to use reference data type: BigInteger, loops, console input and output, and method overloading   Problem statement  Write a program that takes an integer input n from the user and calculates factorials of numbers from 1 to n in two ways - first, using int as the data type and second, using BigInteger as the data type.  Factorial rules:  0! = 1  n! = n x (n-1)!  Factorial of a negative number is undetermined. So your program should print 1 whenever a negative number is passed to it.  The list of factorials for n <= 15 is shown below. Notice when n >= 13, n! values differ because int can handle only up to 2,147,483,647 Can you find out at what value of n will n! run out of space if n! is stored in a variable of type ‘long’? . So you need to create a program that uses BigInteger data type to calculate factorials for n >=13.   The console I\/O for all these four scenarios are shown below.   Scenario 1  Enter n 0 Factorial of 0 is 1    Scenario 2  Enter n 1 Factorial of 1 is 1    Scenario 3  Enter n 5 Factorial of 5 is 120    Scenario 4  Enter n 13 Factorial of 13 is 6,227,020,800    Solution Design  The program has one class Factorial that has three methods as shown in the diagram below. The calcFactorial() method is overloaded as one takes int and the other BigInteger as a parameter.   Factorial class diagram    Here is the code file with some starter code to help you get started. Fill in the code where it says \/\/write your code here .  Note that the package name is lab2 .   NameSorter   package lab2; import java.math.BigInteger; \/**Factorial class calculates factorial of a number of potentially unlimited size. * It has an overloaded calcFactorial method, one with int and the other * with BigInteger as a parameter. * The main method takes user input as a number and then prints its factorial value *\/ public class Factorial { \/\/DO NOT change the method signature int calcFactorial(int n) { \/\/write your code here return 0; \/\/to be replaced with appropriate return statement } \/\/DO NOT change the method signature BigInteger calcFactorial(BigInteger n) { \/\/write your code here return null; \/\/to be replaced with appropriate return statement } public static void main(String[] args) { int n = 0; Factorial factorial = new Factorial(); \/\/write the console I\/O statements here if (n < 13) System.out.printf(\"Factorial of %d is %,d%n\", n, factorial.calcFactorial(n) ); else System.out.printf(\"Factorial of %d is %,d%n\", n, factorial.calcFactorial(BigInteger.valueOf(n))); } }    Test your program with the following JUnit test cases.   Factorial Test Cases   package lab2; import static org.junit.Assert.*; import java.math.BigInteger; import org.junit.Test; public class TestFactorial { Factorial factorial = new Factorial(); @Test public void test1_ZeroFactorial() { assertEquals(\"Test 0!\", 1, factorial.calcFactorial(0)); } @Test public void test2_NegativeFactorial() { assertEquals(\"Test -2!\", 1, factorial.calcFactorial(-2)); } @Test public void test3_LessThan13Factorial() { assertEquals(\"Test 7!\", 5040, factorial.calcFactorial(7)); } @Test public void test4_GreaterThan13Factorial() { assertEquals(\"Test 15!\", \"1307674368000\", factorial.calcFactorial(new BigInteger(\"15\")).toString()); } }    "
+  "body": " Lab 2  In this lab, you will learn to use reference data type: BigInteger, loops, console input and output, and method overloading.   Problem statement  Write a program that takes an integer input n from the user and calculates factorials of numbers from 1 to n in two ways - first, using int as the data type and second, using BigInteger as the data type.  Factorial rules:  0! = 1  n! = n x (n-1)!  Factorial of a negative number is undetermined. So your program should print 1 whenever a negative number is passed to it.  The list of factorials for n <= 15 is shown below. Notice when n >= 13, n! values differ because int can handle only up to 2,147,483,647 Can you find out at what value of n will n! run out of space if n! is stored in a variable of type ‘long’? . So you need to create a program that uses BigInteger data type to calculate factorials for n >=13.   The console I\/O for all these four scenarios are shown below.   Scenario 1  Enter n 0 Factorial of 0 is 1    Scenario 2  Enter n 1 Factorial of 1 is 1    Scenario 3  Enter n 5 Factorial of 5 is 120    Scenario 4  Enter n 13 Factorial of 13 is 6,227,020,800    Solution Design  The program has one class Factorial that has three methods as shown in the diagram below. The calcFactorial() method is overloaded as one takes int and the other BigInteger as a parameter.   Factorial class diagram    Here is the code file with some starter code to help you get started. Fill in the code where it says \/\/write your code here .  Note that the package name is lab2 .   Factorial   package lab2; import java.math.BigInteger; \/**Factorial class calculates factorial of a number of potentially unlimited size. * It has an overloaded calcFactorial method, one with int and the other * with BigInteger as a parameter. * The main method takes user input as a number and then prints its factorial value *\/ public class Factorial { \/\/DO NOT change the method signature int calcFactorial(int n) { \/\/write your code here return 0; \/\/to be replaced with appropriate return statement } \/\/DO NOT change the method signature BigInteger calcFactorial(BigInteger n) { \/\/write your code here return null; \/\/to be replaced with appropriate return statement } public static void main(String[] args) { int n = 0; Factorial factorial = new Factorial(); \/\/write the console I\/O statements here if (n < 13) System.out.printf(\"Factorial of %d is %,d%n\", n, factorial.calcFactorial(n) ); else System.out.printf(\"Factorial of %d is %,d%n\", n, factorial.calcFactorial(BigInteger.valueOf(n))); } }    Test your program with the following JUnit test cases.   Factorial Test Cases   package lab2; import static org.junit.Assert.*; import java.math.BigInteger; import org.junit.Test; public class TestFactorial { Factorial factorial = new Factorial(); @Test public void test1_ZeroFactorial() { assertEquals(\"Test 0!\", 1, factorial.calcFactorial(0)); } @Test public void test2_NegativeFactorial() { assertEquals(\"Test -2!\", 1, factorial.calcFactorial(-2)); } @Test public void test3_LessThan13Factorial() { assertEquals(\"Test 7!\", 5040, factorial.calcFactorial(7)); } @Test public void test4_GreaterThan13Factorial() { assertEquals(\"Test 15!\", \"1307674368000\", factorial.calcFactorial(new BigInteger(\"15\")).toString()); } }    "
 },
 {
   "id": "lab2",
@@ -411,8 +411,8 @@ var ptx_lunr_docs = [
   "url": "sec-10-lab-02-factorial.html#lab2",
   "type": "Listing",
   "number": "10.1.1",
-  "title": "NameSorter",
-  "body": " NameSorter   package lab2; import java.math.BigInteger; \/**Factorial class calculates factorial of a number of potentially unlimited size. * It has an overloaded calcFactorial method, one with int and the other * with BigInteger as a parameter. * The main method takes user input as a number and then prints its factorial value *\/ public class Factorial { \/\/DO NOT change the method signature int calcFactorial(int n) { \/\/write your code here return 0; \/\/to be replaced with appropriate return statement } \/\/DO NOT change the method signature BigInteger calcFactorial(BigInteger n) { \/\/write your code here return null; \/\/to be replaced with appropriate return statement } public static void main(String[] args) { int n = 0; Factorial factorial = new Factorial(); \/\/write the console I\/O statements here if (n < 13) System.out.printf(\"Factorial of %d is %,d%n\", n, factorial.calcFactorial(n) ); else System.out.printf(\"Factorial of %d is %,d%n\", n, factorial.calcFactorial(BigInteger.valueOf(n))); } }   "
+  "title": "Factorial",
+  "body": " Factorial   package lab2; import java.math.BigInteger; \/**Factorial class calculates factorial of a number of potentially unlimited size. * It has an overloaded calcFactorial method, one with int and the other * with BigInteger as a parameter. * The main method takes user input as a number and then prints its factorial value *\/ public class Factorial { \/\/DO NOT change the method signature int calcFactorial(int n) { \/\/write your code here return 0; \/\/to be replaced with appropriate return statement } \/\/DO NOT change the method signature BigInteger calcFactorial(BigInteger n) { \/\/write your code here return null; \/\/to be replaced with appropriate return statement } public static void main(String[] args) { int n = 0; Factorial factorial = new Factorial(); \/\/write the console I\/O statements here if (n < 13) System.out.printf(\"Factorial of %d is %,d%n\", n, factorial.calcFactorial(n) ); else System.out.printf(\"Factorial of %d is %,d%n\", n, factorial.calcFactorial(BigInteger.valueOf(n))); } }   "
 },
 {
   "id": "lab2-test",
@@ -422,6 +422,87 @@ var ptx_lunr_docs = [
   "number": "10.1.2",
   "title": "Factorial Test Cases",
   "body": " Factorial Test Cases   package lab2; import static org.junit.Assert.*; import java.math.BigInteger; import org.junit.Test; public class TestFactorial { Factorial factorial = new Factorial(); @Test public void test1_ZeroFactorial() { assertEquals(\"Test 0!\", 1, factorial.calcFactorial(0)); } @Test public void test2_NegativeFactorial() { assertEquals(\"Test -2!\", 1, factorial.calcFactorial(-2)); } @Test public void test3_LessThan13Factorial() { assertEquals(\"Test 7!\", 5040, factorial.calcFactorial(7)); } @Test public void test4_GreaterThan13Factorial() { assertEquals(\"Test 15!\", \"1307674368000\", factorial.calcFactorial(new BigInteger(\"15\")).toString()); } }   "
+},
+{
+  "id": "sec-11-quiz-02",
+  "level": "1",
+  "url": "sec-11-quiz-02.html",
+  "type": "Section",
+  "number": "11.1",
+  "title": "Quiz 2",
+  "body": " Quiz 2    Which of the following components of a class store the ‘state’ of the object?     Member variables  Correct!    Methods  Incorrect!    Variables declared inside a method  Inorrect!       What will be the printed output of the code given below?   public class SomeClass { public static void main(String[] args) { String[] names = {\"abc\", \"xyz\"}; SomeClass sc = new SomeClass(); sc.someMethod(names); for (String s : names) System.out.println(s + \" \"); } void someMethod(String[] names) { String[] newNames = {\"def\", \"ghi\"}; names = newNames; } }      abc xyz  Correct!    def ghi  Incorrect!    abc xyz def ghi  Incorrect!       I want to overload the calculateInterest() method in my BankAccount class as shown in the code below. However, I am getting compilation error that says Duplicate method calculateInterest(float) in type BankAccount . What changes do I need to make to correctly apply method overloading??   public class BankAccount { public float calculateInterest(float amount) { \/\/some code } public void calculateInterest(float amount) { \/\/some code } }      Make the return type of the method same for both.  Incorrect!    Change the number or type of method parameters in one of them.  Correct!    Change the method name.  Incorrect!       What would be the output of the code shown below?   public class NameSorter { public static void main(String[] args) { String[] names = {\"Dave\", \"Bob\", \"Peter\"}; sorter(names); for (String s: names) System.out.print(s + \", \"); } public static void sorter(String[] strings) { Arrays.sort(strings); } }      Bob, Dave, Peter  Correct!    Dave, Bob, Peter  Incorrect!    Peter, Dave, Bob  Incorrect!    Bob, Peter, Dave  Incorrect!       What is the output of this program?   public class Greeter { public static void main(String[] args) { String[] greetings = new String[3]; for (String s: greetings) { System.out.println(s); System.out.prinltn(\"Length of this greeting is \" + s.length()); } } }       null  Exception in thread main java.lang.NullPointedException   Correct!     null  null  null   Incorrect!    0  Incorrect!    The program won't compile.  Incorrect!     "
+},
+{
+  "id": "mcq-state",
+  "level": "2",
+  "url": "sec-11-quiz-02.html#mcq-state",
+  "type": "Checkpoint",
+  "number": "11.1.1",
+  "title": "",
+  "body": "  Which of the following components of a class store the ‘state’ of the object?     Member variables  Correct!    Methods  Incorrect!    Variables declared inside a method  Inorrect!    "
+},
+{
+  "id": "mcq-names",
+  "level": "2",
+  "url": "sec-11-quiz-02.html#mcq-names",
+  "type": "Checkpoint",
+  "number": "11.1.2",
+  "title": "",
+  "body": "  What will be the printed output of the code given below?   public class SomeClass { public static void main(String[] args) { String[] names = {\"abc\", \"xyz\"}; SomeClass sc = new SomeClass(); sc.someMethod(names); for (String s : names) System.out.println(s + \" \"); } void someMethod(String[] names) { String[] newNames = {\"def\", \"ghi\"}; names = newNames; } }      abc xyz  Correct!    def ghi  Incorrect!    abc xyz def ghi  Incorrect!    "
+},
+{
+  "id": "mcq-overloading",
+  "level": "2",
+  "url": "sec-11-quiz-02.html#mcq-overloading",
+  "type": "Checkpoint",
+  "number": "11.1.3",
+  "title": "",
+  "body": "  I want to overload the calculateInterest() method in my BankAccount class as shown in the code below. However, I am getting compilation error that says Duplicate method calculateInterest(float) in type BankAccount . What changes do I need to make to correctly apply method overloading??   public class BankAccount { public float calculateInterest(float amount) { \/\/some code } public void calculateInterest(float amount) { \/\/some code } }      Make the return type of the method same for both.  Incorrect!    Change the number or type of method parameters in one of them.  Correct!    Change the method name.  Incorrect!    "
+},
+{
+  "id": "mcq-namesorter",
+  "level": "2",
+  "url": "sec-11-quiz-02.html#mcq-namesorter",
+  "type": "Checkpoint",
+  "number": "11.1.4",
+  "title": "",
+  "body": "  What would be the output of the code shown below?   public class NameSorter { public static void main(String[] args) { String[] names = {\"Dave\", \"Bob\", \"Peter\"}; sorter(names); for (String s: names) System.out.print(s + \", \"); } public static void sorter(String[] strings) { Arrays.sort(strings); } }      Bob, Dave, Peter  Correct!    Dave, Bob, Peter  Incorrect!    Peter, Dave, Bob  Incorrect!    Bob, Peter, Dave  Incorrect!    "
+},
+{
+  "id": "mcq-greeter",
+  "level": "2",
+  "url": "sec-11-quiz-02.html#mcq-greeter",
+  "type": "Checkpoint",
+  "number": "11.1.5",
+  "title": "",
+  "body": "  What is the output of this program?   public class Greeter { public static void main(String[] args) { String[] greetings = new String[3]; for (String s: greetings) { System.out.println(s); System.out.prinltn(\"Length of this greeting is \" + s.length()); } } }       null  Exception in thread main java.lang.NullPointedException   Correct!     null  null  null   Incorrect!    0  Incorrect!    The program won't compile.  Incorrect!    "
+},
+{
+  "id": "sec-12-01-inheritance",
+  "level": "1",
+  "url": "sec-12-01-inheritance.html",
+  "type": "Section",
+  "number": "12.1",
+  "title": "Inheritance",
+  "body": " Inheritance   Learn the first object oriented principle - Inheritance.   Video: Inheritance     What does the statement ‘Java doesn’t support multiple-inheritance’ mean?     A class can have only one child class.  Incorrect! A class can have as many children as needed.    A class can have only one parent class.  Correct! Java allows a class to have either zero or only one parent.    Multiple classes cannot inherit from the same parent.  Incorrect! As one class can have many children, many classes can inherit from one class.       What will be the output of the following program?   public class BankAccount { String ownerID; double accountBalance; public void deposit(double amount) { accountBalance += amount; } public void withdraw(double amount) { accountBalance -= amount; } } public class SavingAccount extends BankAccount { public void calculateInterest() { accountBalance *= 1.05; } } public class Bank { public static void main(String[] args) { SavingAccount saver = new SavingAccount(); saver.accountBalance = 100; saver.deposit(10); System.out.println(saver.accountBalance); } }      10  Incorrect! Notice that accountBalance is first initialized with 100 before 10 is deposited.    110  Correct! The accountBalance is first initialized with 100 and then10 is deposited.    0  Incorrect! Notice that accountBalance is first initialized with 100 and then 10 is deposited.    105  Incorrect! Notice that accountBalance is first initialized with 100 and then 10 is deposited.    It will throw an error.  Incorrect! This program doesn't have any problem that could lead to an error.     "
+},
+{
+  "id": "mcq-multipleinheritance",
+  "level": "2",
+  "url": "sec-12-01-inheritance.html#mcq-multipleinheritance",
+  "type": "Checkpoint",
+  "number": "12.1.1",
+  "title": "",
+  "body": "  What does the statement ‘Java doesn’t support multiple-inheritance’ mean?     A class can have only one child class.  Incorrect! A class can have as many children as needed.    A class can have only one parent class.  Correct! Java allows a class to have either zero or only one parent.    Multiple classes cannot inherit from the same parent.  Incorrect! As one class can have many children, many classes can inherit from one class.    "
+},
+{
+  "id": "mcq-inheritance",
+  "level": "2",
+  "url": "sec-12-01-inheritance.html#mcq-inheritance",
+  "type": "Checkpoint",
+  "number": "12.1.2",
+  "title": "",
+  "body": "  What will be the output of the following program?   public class BankAccount { String ownerID; double accountBalance; public void deposit(double amount) { accountBalance += amount; } public void withdraw(double amount) { accountBalance -= amount; } } public class SavingAccount extends BankAccount { public void calculateInterest() { accountBalance *= 1.05; } } public class Bank { public static void main(String[] args) { SavingAccount saver = new SavingAccount(); saver.accountBalance = 100; saver.deposit(10); System.out.println(saver.accountBalance); } }      10  Incorrect! Notice that accountBalance is first initialized with 100 before 10 is deposited.    110  Correct! The accountBalance is first initialized with 100 and then10 is deposited.    0  Incorrect! Notice that accountBalance is first initialized with 100 and then 10 is deposited.    105  Incorrect! Notice that accountBalance is first initialized with 100 and then 10 is deposited.    It will throw an error.  Incorrect! This program doesn't have any problem that could lead to an error.    "
 },
 {
   "id": "backmatter-2",
