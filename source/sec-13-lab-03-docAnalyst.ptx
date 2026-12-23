@@ -302,7 +302,7 @@ abstract class Document {
     <listing xml:id="lab3-test">
         <title>Document</title>
 
-        <program xml:id="DocAnalyst" interactive="activecode" language="java">
+        <program xml:id="DocAnalyst-test" interactive="activecode" language="java">
             <code>
     package lab3;
 
