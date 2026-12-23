@@ -70,7 +70,7 @@
          The program has one class Factorial that has three methods as shown in the diagram below. The calcFactorial() method is overloaded as one takes int and the other BigInteger as a parameter. </p>
     
 
-    <image source="images/Factorial.png" width="50%">
+    <image source="images/FactorialClass.png" width="50%">
         <shortdescription>Factorial class diagram</shortdescription>
         
     </image>
