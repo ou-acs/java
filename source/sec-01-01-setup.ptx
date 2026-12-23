@@ -44,7 +44,7 @@
 <p><alert>Note that the package name is lab0a</alert>.</p>
 
 <listing xml:id="lab-0a">
-    <title>Calculator</title>
+    <title>Calculator.java</title>
     <program xml:id="Calculator" interactive="activecode" language="java">
     <code>
         package lab0a;

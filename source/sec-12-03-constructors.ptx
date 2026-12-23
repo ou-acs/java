@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-12-03-constructors" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Constructors</title>
+
+    <introduction>
+        <p>
+            Learn how constructors create objects from a class.
+        </p>
+    </introduction>
+
+    <p>
+        Video: Constructors
+    </p>
+
+    <video youtube="qtVmhMkojsU"/>
+    <exercise label="mcq-box">
+        <statement>
+            <p>
+                In a class named Box, which of the following is the default
+                constructor?
+            </p>
+        </statement>
+
+        <choices>
+            <choice correct="no">
+                <statement>
+                    <p>
+                        A method with any name and no parameters.
+                    </p>
+                </statement>
+
+                <feedback>
+                    <p>
+                        Incorrect!
+                        A constructor has the same name as the class name.
+                        So it should be Box().
+                    </p>
+                </feedback>
+            </choice>
+
+            <choice correct="yes">
+                <statement>
+                    <p>
+                        A method with Box as its name and no parameters.
+                    </p>
+                </statement>
+
+                <feedback>
+                    <p>
+                        Correct!
+                        Constructors have same name as the class name, and default constructors have no arguments, so it will be method Box().
+                    </p>
+                </feedback>
+            </choice>
+
+            <choice correct="no">
+                <statement>
+                    <p>
+                        A method with Box as its name and any number of
+                        parameters.
+                    </p>
+                </statement>
+
+                <feedback>
+                    <p>
+                        Incorrect! While the name Box is correct, a default constructor has no parameters. So it will be the method Box().
+                    </p>
+                </feedback>
+            </choice>
+        </choices>
+    </exercise>
+
+
+
+   <exercise label="mcq-constructor">
+        <statement>
+            <p>
+                In a class named BankAccount, I have defined a method BankAccount(). Another class SavingsAccount inherits from BankAccount class. What must I do in SavingsAccount class?
+            </p>
+        </statement>
+
+        <choices>
+            <choice correct="no">
+                <statement>
+                    <p>
+                        I must define a default constructor for SavingsAccount class which invokes BankAccount’s default constructor 
+                    </p>
+                </statement>
+
+                <feedback>
+                    <p>
+                        Incorrect! If the super-class has a default constructor (implicit or explicit), it gets automatically invoked in the child's constructor. 
+                    </p>
+                </feedback>
+            </choice>
+
+            <choice correct="no">
+                <statement>
+                    <p>
+                        Any constructor in SavingsAccount class must invoke BankAccount’s default constructor.
+                    </p>
+                </statement>
+
+                <feedback>
+                    <p>
+                        Incorrect! If the super-class has a default constructor (implicit or explicit), it gets automatically invoked in the child's constructor. 
+                    </p>
+                </feedback>
+            </choice>
+
+            <choice correct="yes">
+                <statement>
+                    <p>
+                        Nothing specifically required in SavingsAccount class.
+                    </p>
+                </statement>
+
+                <feedback>
+                    <p>
+                        Correct! If the super-class has a default constructor (implicit or explicit), it gets automatically invoked in the child's constructor.  
+                    </p>
+                </feedback>
+            </choice>
+        </choices>
+    </exercise>
+
+
+
+</section>

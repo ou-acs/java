@@ -1,0 +1,39 @@
+@startuml DocAnalyst
+!pragma layout smetana
+
+skinparam classAttributeIconSize 0
+skinparam class {
+    BackgroundColor white
+    ArrowColor green
+    BorderColor black
+}
+
+class DocAnalyst {
+    {static}main(args: String[]): void
+}
+
+abstract class Document {
+    filename: String
+    fileContent: StringBuilder
+    Document(filename: String)
+    readFile(): void
+    {abstract}collectDocInfo(): void
+
+}
+
+class RegularDoc extends Document {
+    wordCount: int
+    RegularDoc(filename: String)
+    collectDocInfo(): void
+}
+
+class CSVDoc extends Document {
+    rowCount: int
+    columnCount: int
+    CSVDoc(filename: String)
+    collectDocInfo(): void
+}
+DocAnalyst o- Document
+
+
+@enduml

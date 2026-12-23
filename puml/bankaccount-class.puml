@@ -1,0 +1,25 @@
+@startuml BankAccount
+!pragma layout smetana
+
+skinparam classAttributeIconSize 0
+skinparam class {
+    BackgroundColor white
+    ArrowColor green
+    BorderColor black
+}
+
+class BankAccount {
+    ownerId: String
+    accountBalance: float
+    deposit(amount: float): void
+    withdraw(amount: float): void
+}
+class SavingsAccount extends BankAccount{
+    calculateInterest(): float
+    
+}
+class CheckingAccount extends BankAccount{
+    calculateInterest(): float
+    
+}
+@enduml

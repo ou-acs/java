@@ -1,0 +1,349 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-13-lab-03-docAnalyst" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Lab 3</title>
+
+    <p>
+        In this lab, you will learn to use
+    </p>
+
+    <ul>
+        <li>Inheritance and composition </li>
+        <li> Method overriding &gt;</li> 
+        <li>Abstract and concrete classes</li> 
+            <li>Handling text-files </li>
+    </ul>
+
+    <paragraphs>
+        <title>Problem statement</title>
+        <p>
+            Write a program that takes the name of a text file from the user.
+            If the file is a regular text file (e.g.
+            sample.txt), it prints its word count (Scenario 1).
+            If it is a CSV (comma separated values) file arranged in rows and
+            columns (e.g., books.csv), then it prints the number of rows and
+            columns in it (Scenario 2).
+        </p>
+
+        <p>
+            Assume that the regular text file has whitespace as the word
+            delimiter, and that the CSV file has all rows with equals number of
+            columns (or commas).
+        </p>
+    </paragraphs>
+
+    <paragraphs>
+        <title>Text in sample.txt</title>
+
+        <pre>
+This is a sample file. This file will be used to test the word-count, text-search, and text-replace features in Text Editor program's first version. 
+        </pre>
+        <p/>
+        <p>
+            Download the <dataurl source="data/sample.txt">sample.txt </dataurl>
+            for this lab.
+        </p>
+    </paragraphs>
+
+    <paragraphs>
+        <title>Text in books.csv</title>
+
+        <pre>
+Good to Great, Jim Collins, 300, Harper Business 
+Outliers, Malcolm Gladwell, 336, Back Bay Books 
+Blink, Malcolm Gladwell, 296, Back Bay Books 
+The 7 Habits of Highly Effective People, Stephen Covey, 432, Simon \&amp; Schuster 
+Core Java Volume 1, Cay S. Horstmann and Gary Cornell, 836, Prentice Hall 
+Core Java Volume 2, Cay S. Horstmann and Gary Cornell, 1152, Prentice Hall 
+        </pre>
+        <p>
+            Download the <dataurl source="data/books.csv">books.csv </dataurl>
+            for this lab.
+        </p>
+    </paragraphs>
+
+    <paragraphs>
+        <title>Scenario 1</title>
+
+        <pre>
+    Enter file name
+    sample.txt
+    This file has 24 words
+        </pre>
+    </paragraphs>
+
+    <paragraphs>
+        <title>Scenario 2</title>
+
+        <pre>
+    Enter file name
+    books.csv
+    books.csv has 6 rows and 4 columns
+
+        </pre>
+    </paragraphs>
+
+    <paragraphs>
+        <title>Solution Design</title>
+
+        <p>
+            The program has four classes as shown below.
+            DocAnalyst uses RegularDoc and CSVDoc that extend Document class.
+            Document is an abstract class with one abstract method
+            collectDocInfo().
+            Note that while the class diagram shows an Aggregation relationship,
+            no member variables of RegularDoc or CSVDoc are shown in DocAnalyst.
+            You may create them as member variables or just as local variables
+            in main() method.
+        </p>
+
+        <image source="images/DocAnalyst.png" width="50%">
+            <shortdescription>Factorial class diagram</shortdescription>
+        </image>
+
+        <table>
+            <title>Class and method descriptions</title>
+
+            <tabular top="major" bottom="major" left="minor" right="minor">
+                <row header="yes">
+                    <cell>Class</cell>
+                    <cell>Method / Variable</cell>
+                    <cell>Description</cell>
+                </row>
+
+                <row>
+                    <cell>Document</cell>
+                    <cell>filename</cell>
+                    <cell>
+                        This variable has the filename entered by the user.
+                        It is initialized in the Document’s constructor.
+                    </cell>
+                </row>
+
+                <row>
+                    <cell>Document</cell>
+                    <cell>fileContent</cell>
+                    <cell>
+                        This variable has content of the file read in the method
+                        readFile()
+                    </cell>
+                </row>
+
+                <row>
+                    <cell>Document</cell>
+                    <cell>Document()</cell>
+                    <cell>
+                        Constructor that initializes the member variable
+                        filename
+                    </cell>
+                </row>
+
+                <row>
+                    <cell>Document</cell>
+                    <cell>readFile()</cell>
+                    <cell>
+                        Opens the file with ‘filename’ and reads its contents
+                        into fileContent
+                    </cell>
+                </row>
+
+                <row>
+                    <cell>Document</cell>
+                    <cell>collectDocInfo()</cell>
+                    <cell>
+                        Abstract method to be implemented by child classes
+                    </cell>
+                </row>
+
+                <row>
+                    <cell>RegularDoc</cell>
+                    <cell>wordCount</cell>
+                    <cell>
+                        Stores the number of words in the file.
+                        Assume the whitespace is the word delimiter
+                    </cell>
+                </row>
+
+                <row>
+                    <cell>RegularDoc</cell>
+                    <cell>RegularDoc(filename)</cell>
+                    <cell>Constructor that invokes the parent constructor</cell>
+                </row>
+
+                <row>
+                    <cell>RegularDoc</cell>
+                    <cell>collectDocInfo()</cell>
+                    <cell>
+                        Uses the parent’s fileContent to count the number of
+                        words.
+                        Stores this value in member variable wordCount
+                    </cell>
+                </row>
+
+                <row>
+                    <cell>CSVDoc</cell>
+                    <cell>rowCount</cell>
+                    <cell>
+                        Stores the number of rows in the document.
+                        Assume that each row is separated by a newline character
+                        \n
+                    </cell>
+                </row>
+
+                <row>
+                    <cell>CSVDoc</cell>
+                    <cell>columnCount</cell>
+                    <cell>
+                        Stores the number of columns in each row.
+                        Assume that each row has same number of columns, and
+                        each column is separated by a comma
+                    </cell>
+                </row>
+
+                <row>
+                    <cell>CSVDoc</cell>
+                    <cell>CSVDoc(filename)</cell>
+                    <cell>Constructor that invokes the parent constructor</cell>
+                </row>
+
+                <row>
+                    <cell>CSVDoc</cell>
+                    <cell>collectDocInfo()</cell>
+                    <cell>
+                        Uses the parent’s fileContent to count the number of
+                        rows and columns.
+                        Stores these values in the member variables rowCount and
+                        columnCount
+                    </cell>
+                </row>
+
+                <row>
+                    <cell>DocAnalyst</cell>
+                    <cell>main()</cell>
+                    <cell>
+                        <p>
+                            Gets the program started, takes filename input from
+                            user, and depending on whether the file is a csv
+                            file (with extension .csv) or a regular file (any
+                            other extension), it instantiates the appropriate
+                            class.
+                            It then invokes the object’s readFile() and
+                            collectDocInfo() methods.
+                            Finally it prints the word count or row/column count
+                            depending on the file type.
+                        </p>
+
+                        <p>
+                            <em>Hint: To find whether the filename entered by user is a .csv, one option is to use the String method .endsWith()</em>
+                        </p>
+                    </cell>
+                </row>
+            </tabular>
+        </table>
+
+        <p>
+            Here is the Document.java file with some starter code to help you
+            get started. Fill in the code where it says <em>//write your code here</em>. Create all other files as needed.
+        </p>
+
+        <p>
+            <alert>Note that the package name is lab3</alert>.
+        </p>
+    </paragraphs>
+
+    <listing xml:id="lab3">
+        <title>Document.java</title>
+
+        <program xml:id="DocAnalyst" interactive="activecode" language="java">
+            <code>
+package lab3;
+
+import java.io.File;
+import java.io.FileNotFoundException;
+import java.util.Scanner;
+
+abstract class Document {
+	String filename;		//stores file name provided in the constructor
+	StringBuilder fileContent = new StringBuilder();
+	
+	Document(String filename) {
+		this.filename = filename;
+	}
+	
+	/**readFile() method takes Document's filename and opens the file. 
+	 * Then it reads its contents into fileContent StringBuilder. 
+	 * It preserves the newline breaks in the content.
+	 */
+	void readFile() {
+		File file = new File(filename);
+		try {
+			Scanner input = new Scanner(file);
+			while (input.hasNextLine()) {
+				fileContent.append(input.nextLine() + "\n");
+			}
+			input.close();
+		} catch (FileNotFoundException e) {
+			e.printStackTrace();
+		}
+		
+	}
+	
+	/**collectDocInfo() to be implemented by child classes */
+	abstract void collectDocInfo();
+}
+            </code>
+        </program>
+    </listing>
+
+    <p>
+        Test your code with the test cases listed below.
+    </p>
+
+    <listing xml:id="lab3-test">
+        <title>Document</title>
+
+        <program xml:id="DocAnalyst" interactive="activecode" language="java">
+            <code>
+    package lab3;
+
+    import static org.junit.Assert.*;
+    import org.junit.Before;
+    import org.junit.Test;
+
+    public class TestDocs {
+        
+        DocAnalyst docAnalyst;  
+        CSVDoc csvDoc = new CSVDoc("books.csv");
+        RegularDoc regularDoc = new RegularDoc("sample.txt");
+        
+        @Before
+        public void setUp() throws Exception {
+            docAnalyst = new DocAnalyst();
+            csvDoc.readFile();
+            csvDoc.collectDocInfo();
+            regularDoc.readFile();
+            regularDoc.collectDocInfo();
+        }
+
+        @Test
+        public void test1_csvRowCount() {
+            assertEquals("Test csv row count", 6, csvDoc.rowCount);
+        }
+        
+        @Test
+        public void test2_csvColumnCount() {
+            assertEquals("Test csv column count", 4, csvDoc.columnCount);
+        }
+        
+        @Test
+        public void test3_regularWordCount() {
+            assertEquals("Test regular word count", 24, regularDoc.wordCount);
+        }
+        
+    }
+
+
+            </code>
+        </program>
+    </listing>
+</section>

@@ -116,7 +116,7 @@
 <p><alert>Note that the package name is lab1</alert>.</p>
 
 <listing xml:id="lab1">
-    <title>NameSorter</title>
+    <title>NameSorter.java</title>
     <program xml:id="NameSorter" interactive="activecode" language="java">
     <code>
     package lab1;

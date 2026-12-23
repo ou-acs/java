@@ -5,5 +5,7 @@
 
   <!-- include sections -->
   <xi:include href="sec-12-01-inheritance.ptx" />
+  <xi:include href="sec-12-02-abstract-classes.ptx" />
+  <xi:include href="sec-12-03-constructors.ptx" />
 
 </chapter>

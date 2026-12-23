@@ -130,7 +130,7 @@
 <p><alert>Note that the package name is lab0b</alert>.</p>
 
 <listing xml:id="lab-0b">
-    <title>BMI Calculator</title>
+    <title>BMICalculator.java</title>
     <program xml:id="BMICalculator" interactive="activecode" language="java">
     <code>
 package lab0b;

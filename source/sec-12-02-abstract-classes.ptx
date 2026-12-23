@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-12-02-abstract-classes" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Abstract Classes</title>
+
+  <introduction>
+    <p> Learn what abstract classes are and their benefits. </p>
+  </introduction>
+
+  <p> Video: Abstract Classes</p>
+  <video youtube="cciXIDYDRTQ"/> 
+
+
+  
+<exercise label="mcq-bankaccount1">
+  <statement>
+    <p>I have the following class structure. I want to move calculateInterest() method to BankAccount class so that all types of accounts that inherit from it implement this method. However, I do not want to implement this method in the BankAccount class as all types of accounts calculate interest differently. Which of the following things need to be done to make this happen? There may be more than one correct option.</p>
+        <image source="images/BankAccount.png" width="50%">
+        <shortdescription>Factorial class diagram</shortdescription>
+        
+    </image>
+  </statement>
+  <choices>
+    <choice correct="yes">
+      <statement><p>Make BankAccount class as abstract.</p></statement>
+      <feedback><p>Correct! That way you won't be forced to implement the calculateIntetrest() method. </p></feedback>
+    </choice>
+    <choice correct="no">
+      <statement><p>Make SavingsAccount class as abstract. </p></statement>
+      <feedback><p>Incorrect! That doesn't solve our problem, and will stop us from instantiating this class.</p></feedback>
+    </choice>
+    <choice correct="no">
+      <statement><p> Make CheckingAccount class as abstract. </p></statement>
+      <feedback><p>Incorrect! That doesn't solve our problem, and will stop us from instantiating this class.</p></feedback>
+    </choice>
+    <choice correct="yes">
+      <statement><p> Make calculateInterest() an abstract method in BankAccount class. </p></statement>
+      <feedback><p>Correct! That way you won't be forced to implement the calculateIntetrest() method.</p></feedback>
+    </choice>
+    <choice correct="no">
+      <statement><p> Make calculateInterest() an abstract method in SavingsAccount class. </p></statement>
+      <feedback><p>Incorrect! That doesn't solve our problem, and will stop us from instantiating this class. Moreover, SavingsAccount class will then also have to be declared as abstract.</p></feedback>
+    </choice>
+    <choice correct="no">
+      <statement><p>Make calculateInterest() an abstract method in CheckingAccount class. </p></statement>
+      <feedback><p>Incorrect! That doesn't solve our problem, and will stop us from instantiating this class. Moreover, CheckingAccount class will then also have to be declared as abstract.</p></feedback>
+    </choice>
+  </choices>
+</exercise>
+
+<exercise label="mcq-bankaccount2">
+  <statement>
+    <p>Given the code shown below, the line number in the code that will give an error is: <fillin answer="11" mode="number" /></p>
+        <program xml:id="mcq-bankaccount2" interactive="activecode" language="java" line-numbers="yes">
+        <code>
+        abstract class BankAccount {
+            abstract float calculateInterest();
+        } 
+        class SavingAccount extends BankAccount { 
+            float calculateInterest() { 
+                //some code
+            } 
+        } 
+        class Bank { 
+            public static void main(String[] args) {
+                BankAccount bankAccount = new BankAccount();
+                SavingAccount savingAccount = new SavingAccount();
+            } 
+        }
+      </code>
+    </program>
+  </statement>
+  <evaluation>
+    <evaluate>
+      <test correct="yes">
+      <numcmp use-answer="yes"/>
+      <feedback>
+          <p>Correct! An abstract class cannot be instantiated.</p>
+        </feedback>
+    </test>
+    </evaluate>
+  </evaluation>
+  
+</exercise>
+
+</section>

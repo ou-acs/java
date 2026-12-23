@@ -79,7 +79,7 @@
 <p><alert>Note that the package name is lab2</alert>.</p>
 
 <listing xml:id="lab2">
-    <title>Factorial</title>
+    <title>Factorial.java</title>
     <program xml:id="Factorial" interactive="activecode" language="java">
     <code>
     package lab2;
