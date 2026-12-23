@@ -24,6 +24,8 @@
     <xi:include href="./ch-08-classes-and-objects.ptx"/>
     <xi:include href="./ch-09-handling-text.ptx"/>
     <xi:include href="./ch-10-lab.ptx"/>
+    <xi:include href="./ch-11-quiz-02.ptx"/>
+    <xi:include href="./ch-12-inheritance.ptx"/>
 
    
 

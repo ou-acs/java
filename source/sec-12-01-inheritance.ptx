@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-12-01-inheritance" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Inheritance</title>
+
+  <introduction>
+    <p> Learn the first object oriented principle - Inheritance. </p>
+  </introduction>
+
+  <p> Video: Inheritance</p>
+  <video youtube="BvlLyei603s"/> 
+
+<exercise label="mcq-multipleinheritance">
+  <statement>
+    <p>What does the statement ‘Java doesn’t support multiple-inheritance’ mean?</p>
+        
+  </statement>
+  <choices>
+    <choice correct="no">
+      <statement><p>A class can have only one child class. </p></statement>
+      <feedback><p>Incorrect! A class can have as many children as needed. </p></feedback>
+    </choice>
+    <choice correct="yes">
+      <statement><p>A class can have only one parent class. </p></statement>
+      <feedback><p>Correct! Java allows a class to have either zero or only one parent.</p></feedback>
+    </choice>
+    <choice correct="no">
+      <statement><p> Multiple classes cannot inherit from the same parent. </p></statement>
+      <feedback><p>Incorrect! As one class can have many children, many classes can inherit from one class. </p></feedback>
+    </choice>
+  </choices>
+</exercise>
+
+<exercise label="mcq-inheritance">
+  <statement>
+    <p>What will be the output of the following program?</p>
+        <program xml:id="mcq-inheritance" interactive="activecode" language="java">
+        <code>
+        public class BankAccount { 
+            String ownerID; 
+            double accountBalance; 
+            public void deposit(double amount) {
+                accountBalance += amount; 
+            } 
+            public void withdraw(double amount) {
+                accountBalance -= amount; 
+            } 
+        } 
+        public class SavingAccount extends BankAccount { 
+            public void calculateInterest() { 
+                accountBalance *= 1.05; 
+            } 
+        } 
+        public class Bank { 
+            public static void main(String[] args) {
+                SavingAccount saver = new SavingAccount(); 
+                saver.accountBalance = 100; 
+                saver.deposit(10); 
+                System.out.println(saver.accountBalance);
+            } 
+        }
+      </code>
+    </program>
+  </statement>
+  <choices>
+    <choice correct="no">
+      <statement><p>10 </p></statement>
+      <feedback><p>Incorrect! Notice that accountBalance is first initialized with 100 before 10 is deposited. </p></feedback>
+    </choice>
+    <choice correct="yes">
+      <statement><p>110 </p></statement>
+      <feedback><p>Correct! The accountBalance is first initialized with 100 and then10 is deposited.</p></feedback>
+    </choice>
+    <choice correct="no">
+      <statement><p> 0 </p></statement>
+      <feedback><p>Incorrect! Notice that accountBalance is first initialized with 100 and then 10 is deposited. </p></feedback>
+    </choice>
+    <choice correct="no">
+      <statement><p> 105 </p></statement>
+      <feedback><p>Incorrect! Notice that accountBalance is first initialized with 100 and then 10 is deposited. </p></feedback>
+    </choice>
+    <choice correct="no">
+      <statement><p> It will throw an error. </p></statement>
+      <feedback><p>Incorrect! This program doesn't have any problem that could lead to an error. </p></feedback>
+    </choice>
+  </choices>
+</exercise>
+
+
+  </section>

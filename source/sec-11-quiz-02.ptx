@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-11-quiz-02" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Quiz 2</title>
+
+<exercise label="mcq-state">
+  <statement>
+    <p>Which of the following components of a class store the ‘state’ of the object?</p>  
+  </statement>
+  <choices>
+    <choice correct="yes">
+      <statement><p>Member variables</p></statement>
+      <feedback><p>Correct! </p></feedback>
+    </choice>
+    <choice correct="no">
+      <statement><p>Methods</p></statement>
+      <feedback><p>Incorrect! </p></feedback>
+    </choice>
+        <choice correct="no">
+      <statement><p>Variables declared inside a method </p></statement>
+      <feedback><p>Inorrect! </p></feedback>
+    </choice>
+  </choices>
+  </exercise>
+
+  <exercise label="mcq-names">
+  <statement>
+    <p>What will be the printed output of the code given below?</p>
+    
+    <program xml:id="mcq-names" interactive="activecode" language="java">
+    <code>
+    public class SomeClass { 
+      public static void main(String[] args) { 
+        String[] names = {"abc", "xyz"}; 
+        SomeClass sc = new SomeClass(); 
+        sc.someMethod(names); 
+        for (String s : names) System.out.println(s + " "); 
+      } 
+      
+      void someMethod(String[] names) { 
+        String[] newNames = {"def", "ghi"}; 
+        names = newNames; 
+      } 
+    }
+    </code>
+    </program>
+    
+  </statement>
+  <choices>
+    <choice correct="yes">
+      <statement><p>abc xyz </p></statement>
+      <feedback><p>Correct! </p></feedback>
+    </choice>
+    <choice correct="no">
+      <statement><p>def ghi</p></statement>
+      <feedback><p>Incorrect! </p></feedback>
+    </choice>
+        <choice correct="no">
+      <statement><p>abc xyz def ghi </p></statement>
+      <feedback><p>Incorrect! </p></feedback>
+    </choice>
+    </choices>
+    </exercise>
+
+  <exercise label="mcq-overloading">
+  <statement>
+    <p>I want to overload the calculateInterest() method in my BankAccount class as shown in the code below. However, I am getting compilation error that says  <q>Duplicate method calculateInterest(float) in type BankAccount</q>. What changes do I need to make to correctly apply method overloading??</p>
+    
+    <program xml:id="mcq-overloading" interactive="activecode" language="java">
+    <code>
+      public class BankAccount { 
+        public float calculateInterest(float amount) { 
+          //some code 
+        } 
+        public void calculateInterest(float amount) { 
+          //some code 
+        } 
+      }
+    </code>
+    </program>
+    
+  </statement>
+  <choices>
+    <choice correct="no">
+      <statement><p>Make the return type of the method same for both.</p></statement>
+      <feedback><p>Incorrect! </p></feedback>
+    </choice>
+    <choice correct="yes">
+      <statement><p>Change the number or type of method parameters in one of them.</p></statement>
+      <feedback><p>Correct! </p></feedback>
+    </choice>
+        <choice correct="no">
+      <statement><p>Change the method name. </p></statement>
+      <feedback><p>Incorrect! </p></feedback>
+    </choice>
+    </choices>
+    </exercise>
+
+  <exercise label="mcq-namesorter">
+  <statement>
+    <p>What would be the output of the code shown below?</p>
+    
+    <program xml:id="mcq-namesorter" interactive="activecode" language="java">
+    <code>
+      public class NameSorter { 
+        public static void main(String[] args) { 
+          String[] names = {"Dave", "Bob", "Peter"}; 
+          sorter(names); 
+          for (String s: names) System.out.print(s + ", "); 
+        }  
+        public static void sorter(String[] strings) {
+          Arrays.sort(strings); 
+        } 
+      }
+    </code>
+    </program>
+    
+  </statement>
+  <choices>
+    <choice correct="yes">
+      <statement><p>Bob, Dave, Peter </p></statement>
+      <feedback><p>Correct! </p></feedback>
+    </choice>
+    <choice correct="no">
+      <statement><p>Dave, Bob, Peter </p></statement>
+      <feedback><p>Incorrect! </p></feedback>
+    </choice>
+    <choice correct="no">
+      <statement><p>Peter, Dave, Bob </p></statement>
+      <feedback><p>Incorrect! </p></feedback>
+    </choice>
+    <choice correct="no">
+      <statement><p>Bob, Peter, Dave </p></statement>
+      <feedback><p>Incorrect! </p></feedback>
+    </choice>
+    </choices>
+</exercise>
+
+ <exercise label="mcq-greeter">
+  <statement>
+    <p>What is the output of this program? Assume the line breaks in the output as needed. </p>
+    
+    <program xml:id="mcq-greeter" interactive="activecode" language="java">
+    <code>
+    public class Greeter {
+      public static void main(String[] args) {
+        String[] greetings = new String[3];
+        for (String s: greetings) {
+          System.out.println(s);
+          System.out.prinltn("Length of this greeting is " + s.length());
+        }
+      }
+    }
+    </code>
+    </program>
+    
+  </statement>
+  <choices>
+    <choice correct="yes">
+      <statement>
+        <p>null</p>
+        <p>Exception in thread <q>main</q> java.lang.NullPointedException</p>
+      </statement>
+      <feedback><p>Correct! </p></feedback>
+    </choice>
+    <choice correct="no">
+      <statement>
+        <p>null </p>
+        <p>null</p>
+        <p>null</p>        
+      </statement>
+      <feedback><p>Incorrect! </p></feedback>
+    </choice>
+    <choice correct="no">
+      <statement><p>0 </p></statement>
+      <feedback><p>Incorrect! </p></feedback>
+    </choice>
+    <choice correct="no">
+      <statement><p>The program won't compile.</p></statement>
+      <feedback><p>Incorrect! </p></feedback>
+    </choice>
+    </choices>
+</exercise>
+
+ <exercise label="mcq-namegreeter">
+  <statement>
+    <p>What is the output of this program? </p>
+    
+    <program xml:id="mcq-namegreeter" interactive="activecode" language="java">
+    <code>
+    public class NameGreeter {
+      public static void main(String[] args) {
+        NameGreeter ng = new NameGreeter();
+        System.out.println(ng.sayHello("Sam", "Smith"));
+      }
+      String sayHello(String firstNAme) {
+        return "Hello " + firstName;
+      }
+      String sayHello(String firstName, String lastName) {
+        return "Hello" + firstName + " " + lastName;
+      }
+      String sayHello() {
+        return "Hello there!";
+      }
+     
+    }
+    </code>
+    </program>
+    
+  </statement>
+  <choices>
+    <choice correct="no">
+      <statement>
+        <p>Hello there!</p>
+      </statement>
+      <feedback><p>Incorrect! </p></feedback>
+    </choice>
+    <choice correct="no">
+      <statement>
+        <p>Hello Sam </p>       
+      </statement>
+      <feedback><p>Incorrect! </p></feedback>
+    </choice>
+    <choice correct="yes">
+      <statement><p>Hello Sam Smith </p></statement>
+      <feedback><p>Correct! </p></feedback>
+    </choice>
+    <choice correct="no">
+      <statement><p>This will give an error.</p></statement>
+      <feedback><p>Incorrect! </p></feedback>
+    </choice>
+    </choices>
+</exercise>
+
+</section>
