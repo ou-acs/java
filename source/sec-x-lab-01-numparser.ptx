@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-x-lab-01-numparser" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Lab X-01</title>
+
+    <p>
+        In this lab, you will learn to
+    </p>
+    <p>
+    <ul>
+        <li>use loops, </li>
+        <li>use the Scanner class for console I/O,</li>
+        <li>parse tokens from a String</li>
+    </ul>
+    </p>
+
+
+    <paragraphs>
+        <title>Problem statement</title>
+        <p>
+            Develop a program that takes a series of numbers entered on the console and prints their sum, average, max and min. All numbers need to be entered in one line separated by a space or a comma. The numbers may be integers or floating, negative or positive. If any garbage characters are entered, the program should ignore them and print them as discarded tokens. The following screenshots provide various scenarios to understand the requirements. To make sure that you apply the concepts to be learned in this lab, a restriction is that you cannot use arrays or collection classes to solve this problem.   
+        </p>
+
+    </paragraphs>
+
+
+    <paragraphs>
+        <title>Scenario 1: No input entered</title>
+
+        <pre>
+    Enter the numbers separated by a space or a comma
+
+    Sum is 0.0
+    Average is NaN
+    Max is 0.0
+    Min is 0.0
+        </pre>
+    </paragraphs>
+
+    <paragraphs>
+        <title>Scenario 2: Integers separated by a space</title>
+
+        <pre>
+    Enter the numbers separated by a space or a comma
+    12 22 -5
+    Sum is 29.0
+    Average is 9.666666666666666
+    Max is 22.0
+    Min is -5.0
+
+        </pre>
+    </paragraphs>
+
+    <paragraphs>
+        <title>Scenario 3: Mix of numbers separated by a space or a comma</title>
+
+        <pre>
+    Enter the numbers separated by a space or a comma
+    10.5, 23, -2
+    Sum is 31.5
+    Average is 10.5
+    Max is 23.0
+    Min is -2.0
+        </pre>
+    </paragraphs>
+
+
+    <paragraphs>
+        <title>Scenario 4: Some numbers and some garbage</title>
+
+        <pre>
+    Enter the numbers separated by a space or a comma
+    23 abc 42, -33.5, 2a
+    Discarded token: abc
+    Discarded token: 2a
+    Sum is 31.5
+    Average is 10.5
+    Max is 42.0
+    Min is -33.5
+        </pre>
+    </paragraphs>
+
+    <paragraphs>
+        <title>Solution Design</title>
+
+        <p>
+            The program has one class with methods as shown in the class diagram below.  
+        </p>
+    </paragraphs>
+<paragraphs>
+    <title>INSERT CLASS DIAGRAM HERE </title>
+
+                
+        <!--
+        <image source="images/DocAnalyst.png" width="50%">
+            <shortdescription>Factorial class diagram</shortdescription>
+        </image>
+        -->
+    
+</paragraphs>
+
+<paragraphs>
+        <table>
+            <title>Method descriptions</title>
+
+            <tabular top="major" bottom="major" left="minor" right="minor">
+                <row header="yes">
+                    <cell>Method / Variable</cell>
+                    <cell>Description</cell>
+                </row>
+
+                <row>
+                    <cell>name()</cell>
+                    <cell>
+                        Takes user input and starts the program. This method is fully coded. Do not change anything in this.
+                    </cell>
+                </row>
+
+                <row>
+                    <cell>parseCalculate()</cell>
+                    <cell>
+                        Takes the input string as a parameter, parses out the numbers, performs calculations, and prints the discarded tokens. You need to write your code in this method.
+                    </cell> 
+                </row>
+
+                <row>
+                    <cell>printResult()</cell>
+                    <cell>
+                        Prints the final result.
+                    </cell>
+                </row>
+
+            </tabular>
+        </table>
+
+        <p>
+            Here is the NumParser.java file with some starter code to help you
+            get started. Fill in the code where it says <em>//write your code here</em>.
+        </p>
+
+        <p>
+            <alert>Note that the package name is labx</alert>.
+        </p>
+    </paragraphs>
+
+    <listing xml:id="labx01">
+        <title>NumParser.java</title>
+
+        <program xml:id="NumParser" interactive="activecode" language="java">
+            <code>
+        package lab1;
+
+        import java.util.Scanner;
+
+        public class NumParser {
+            double sum, max, min; //to store the results to be printed
+            int count; //to count the valid numbers parsed
+
+            /** DO NOT change the main method **/
+            public static void main(String[] args) {
+                Scanner input = new Scanner(System.in);
+                System.out.println("Enter the numbers separated by a space or a comma");
+                String numbers = input.nextLine();
+                NumParser np = new NumParser();
+                np.parseCalculate(numbers);
+                np.printResults();
+                input.close();
+            }
+
+            /**The parseCalculate method takes a string as input parameter and parses
+            * out the valid numbers from it. While parsing, it also calculates sum, max, min, and count.
+            * If it finds any invalid token, it discards it and prints it out as a discarded token 
+            * @param numbers
+            */
+            void parseCalculate(String numbers) {
+                //Write your code here
+            }
+
+            /** The printResult method prints the output as shown 
+            * in the lab-handout
+            */
+            private void printResults() {
+                //Write your code here
+            }
+
+        }
+            </code>
+        </program>
+    </listing>
+
+    <p>
+        Test your code with the test cases listed below.
+    </p>
+
+    <listing xml:id="labx01-test">
+        <title>NumParser Test</title>
+
+        <program xml:id="NumParser-test" interactive="activecode" language="java">
+            <code>
+        package labx01;
+
+        import static org.junit.Assert.*;
+
+        import org.junit.Test;
+
+        public class TestNumParser {
+            
+            NumParser numParser = new NumParser();
+
+            @Test
+            public void test1_NoInput() {
+                numParser.parseCalculate("");
+                assertEquals("Test sum", 0, numParser.sum, 0);
+                assertEquals("Test max", 0, numParser.max, 0);
+                assertEquals("Test min", 0, numParser.min, 0);
+                assertEquals("Test count", 0, numParser.count, 0);
+            }
+            
+            @Test
+            public void test2_IntsAndSpaces() {
+                numParser.parseCalculate("12 22 -5");
+                assertEquals("Test sum", 29, numParser.sum, 0);
+                assertEquals("Test max", 22, numParser.max, 0);
+                assertEquals("Test min", -5, numParser.min, 0);
+                assertEquals("Test count", 3, numParser.count, 0);
+            }
+            
+            @Test
+            public void test3_Mixed() {
+                numParser.parseCalculate("10.5, 23, -32");
+                assertEquals("Test sum", 1.5, numParser.sum, 0);
+                assertEquals("Test max", 23, numParser.max, 0);
+                assertEquals("Test min", -32, numParser.min, 0);
+                assertEquals("Test count", 3, numParser.count, 0);
+            }
+            
+            @Test
+            public void test4_SomeGarbage1() {
+                numParser.parseCalculate("23 abc 42, -33.5, 2a");
+                assertEquals("Test sum", 31.5, numParser.sum, 0);
+                assertEquals("Test max", 42, numParser.max, 0);
+                assertEquals("Test min", -33.5, numParser.min, 0);
+                assertEquals("Test count", 3, numParser.count, 0);
+            }
+            
+            @Test
+            public void test5_SomeGarbage2() {
+                numParser.parseCalculate("abc 33 77");
+                assertEquals("Test sum", 110.0, numParser.sum, 0);
+                assertEquals("Test max", 77, numParser.max, 0);
+                assertEquals("Test min", 33, numParser.min, 0);
+                assertEquals("Test count", 2, numParser.count, 0);
+            }
+            
+            @Test
+            public void test6_AllGarbage() {
+                numParser.parseCalculate("cb 4jf +4f */$");
+                assertEquals("Test sum", 0, numParser.sum, 0);
+                assertEquals("Test max", 0, numParser.max, 0);
+                assertEquals("Test min", 0, numParser.min, 0);
+                assertEquals("Test count", 0, numParser.count, 0);
+            }
+        }
+
+
+            </code>
+        </program>
+    </listing>
+</section>

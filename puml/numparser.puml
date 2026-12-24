@@ -1,0 +1,18 @@
+@startuml NumParser
+skinparam classAttributeIconSize 0
+skinparam class {
+    BackgroundColor white
+    ArrowColor green
+    BorderColor black
+}
+class NumParser {
+    sum: double
+    max: double
+    min: double
+    count: int
+    {static}main(args: String[]): void
+    parseCalculate(numbers: String): void
+    printResults(): void
+}
+@enduml
+
